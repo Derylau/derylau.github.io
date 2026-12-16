@@ -1,4 +1,4 @@
-<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>DEVAKA AI • Creative Pro V1.3</title>
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>DEVAKA AI • Cinematic Creator V1.4</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 Arial,sans-serif;--bg:#090c16;--fg:#f5f6ff;--card:#121727;--line:#283047;--dim:#adb6d0;--a:#6ce5fa;--input:#0c1120}body.light{--bg:#f1f5fb;--fg:#182038;--card:white;--line:#d1d8ec;--dim:#52617c;--a:#006684;--input:#f7f9ff}
 header{border-bottom:1px solid var(--line)}main,.bar{width:min(1150px,92%);margin:auto}.bar,.row,nav,.brand{display:flex;align-items:center;gap:12px}.bar{min-height:76px;justify-content:space-between}.brand{font-size:20px;font-weight:800;letter-spacing:1px;gap:8px}.brand span{color:var(--a)}button,a,select,input,textarea{font:inherit;color:inherit;border-radius:11px}button,a{display:inline-flex;align-items:center;justify-content:center;background:var(--card);padding:10px 15px;border:1px solid var(--line);font-size:14px;font-weight:600;cursor:pointer;text-decoration:none;gap:8px}button:hover,a:hover{border-color:var(--a);color:var(--a)}nav button{background:none;border:0;color:var(--dim);padding:9px 12px}nav .on,.on{color:var(--a);background:color-mix(in srgb,var(--a) 10%,transparent)}main{padding:28px 0}#hero{position:relative;isolation:isolate;overflow:hidden;border-radius:22px;padding:32px 4%;background:#121732;color:white;border:1px solid #313959}canvas.art{position:absolute;width:100%;height:100%;inset:0;z-index:-1}h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,4vw,52px);line-height:1.13;letter-spacing:-1.8px;margin:10px 0 14px}h1 b{color:#7cecff}small,.muted,p,footer{color:var(--dim)}#hero small,.eyebrow{font:bold 12px monospace;letter-spacing:2px;color:#86ecff}#hero p{color:#d5daf2;max-width:490px}h2{font-size:23px;letter-spacing:-.6px}h3{font-size:18px}.row{flex-wrap:wrap}.spread{justify-content:space-between}.section{margin:27px 0 15px}.grid,.cols,.fields{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}.cols{grid-template-columns:1.2fr 1fr;align-items:start}.fields{grid-template-columns:1fr 1fr;gap:14px}.panel,article{padding:23px;border:1px solid var(--line);border-radius:18px;background:var(--card);min-width:0}label{display:block;font-size:14px;font-weight:bold;margin:16px 0 7px}textarea,select,input{display:block;background:var(--input);width:100%;padding:12px 14px;border:1px solid var(--line);min-width:0}select{appearance:none;padding-right:32px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10'%3E%3Cpath d='M2 2L7 7L12 2' fill='none' stroke='%238899ae' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}textarea{resize:vertical;min-height:100px;line-height:1.6}textarea:focus,input:focus,select:focus{outline:2px solid var(--a)}.primary,.primary:hover{background:linear-gradient(110deg,#74ebfc,#94b7ff);color:#071426;border:none;font-size:16px;font-weight:700;padding:13px 21px}.wide{width:100%;margin-top:21px}#output{min-height:273px;margin:20px 0 16px}article{position:relative;overflow:hidden;padding:0;display:flex;flex-direction:column}article div{padding:18px}article p{font-size:15px;margin:8px 0 16px;overflow-wrap:anywhere;white-space:pre-wrap}article canvas{width:100%;height:140px}footer{padding:28px 0 8px;font-size:14px}#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);padding:12px 18px;border-radius:14px;background:#caf7ff;color:#10203a;box-shadow:0 10px 40px #0005;max-width:92%;width:max-content}#toast:empty,[hidden]{display:none!important}.icon{padding:8px 12px;font-size:17px}.tag{font:13px monospace;color:var(--a)}.link{background:none;color:var(--a);border:none;padding:6px}.panel p{margin-top:12px;font-size:14px}#challenge{margin-top:18px;background:#131931aa;border-color:#868cbd88;color:white}
@@ -13,9 +13,16 @@ dialog{color:var(--fg);background:var(--card);border:1px solid var(--line);borde
 #lab .tools{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:18px}#lab .on{border-color:var(--a)}#lab input[type=range]{padding:0;accent-color:var(--a);height:22px}#lab input[type=color]{height:44px;padding:4px}#lab label{margin:12px 0 4px;font-size:13px}#lab output{float:right;color:var(--a);font:14px monospace}#lab small{display:block;margin:12px 0;font-size:13px}#lab h3{margin:14px 0 9px}#lab .group{border-top:1px solid var(--line);margin-top:18px}#lab .tag{font-size:12px}
 #start13{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;overflow:hidden;padding:clamp(22px,4vw,52px);background:radial-gradient(ellipse at 85% 40%,#7961ef30,transparent 65%),var(--card)}#start13 h2{font-size:clamp(26px,3vw,40px);line-height:1.13;margin:15px 0}#start13 p{margin:14px 0 25px}#start13 .samples{display:flex;justify-content:center;padding:20px 0}#start13 .poster{width:33%;height:auto;aspect-ratio:3/4;border:3px solid #edf3fe;border-radius:15px;box-shadow:0 14px 28px #06092377;transform:rotate(-9deg) translateY(6%)}#start13 .poster:nth-child(2){transform:scale(1.13);z-index:1}#start13 .poster:last-child{transform:rotate(9deg) translateY(6%)}
 @media(max-width:820px){#lab,#start13{grid-template-columns:1fr}#start13 .samples{grid-row:1;max-width:375px;width:92%;margin:auto}#lab .desk{top:0;padding:9px;box-shadow:0 8px 20px #0003}#stage{min-height:0;margin:7px 0}#stage canvas{max-height:34dvh}#lab button{padding:8px;font-size:12px}#lab .row{gap:5px}}@media(max-height:540px){#lab .desk{position:static}}
+#film{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0,1.25fr);gap:18px;align-items:start}
+#film .panel{padding:20px}#film .row,.pro14 .row{gap:7px}#film button,.pro14 button{padding:8px 11px;font-size:13px;overflow-wrap:anywhere}#film .primary{padding:13px;font-size:15px}#film small,.pro14 small{display:block;font-size:13px;margin:10px 0}#film .fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#film .fields>*{min-width:0}#film select,#film input,#film textarea{font-size:15px;padding:10px}#film select{padding-right:31px}#film label{margin:12px 0 5px}#film .on,.pro14 .on{border-color:var(--a)}#film .tag{font-size:12px}#film .strip{display:flex;gap:5px;margin:16px 0;flex-wrap:wrap}#film .strip button{flex:1 0 60px;flex-direction:column;gap:3px;padding:8px 3px;font-size:12px}#film .strip b{font:12px monospace;color:var(--a)}
+#film .slate{background:linear-gradient(112deg,#101b32 12%,#212047 78%);overflow:hidden;border-radius:14px;color:white;position:relative;isolation:isolate;padding:23px;margin-bottom:18px;min-height:154px;display:flex;flex-direction:column;justify-content:center}#film .slate .poster{position:absolute;inset:0 0 0 auto;width:47%;height:100%;background-position:100% 0;mask-image:linear-gradient(90deg,transparent,#000 88%);z-index:-1}#film .slate h2{font-size:clamp(22px,2.35vw,32px);line-height:1.12;margin:10px 0;max-width:72%;overflow-wrap:anywhere}#film .slate .tag{color:#8af3ff;letter-spacing:1px}#film .slate small{color:#dde1fe;margin:0;max-width:67%}
+#film .person14{background:var(--input);border-radius:10px;padding:8px 10px;margin:8px 0;font-size:14px;overflow-wrap:anywhere}
+#film .out14{min-height:230px;line-height:1.6;margin-bottom:10px}#film .group14{border-top:1px solid var(--line);margin-top:17px;padding-top:15px}#film .group14 h3{margin-bottom:10px}#film #board14{scroll-margin-top:12px}#film #line14{min-height:68px}.pro14{margin:14px 0}.pro14 input{width:auto;display:inline;accent-color:var(--a)}.pro14 label{display:flex;align-items:center;gap:8px}.pro14 button{max-width:100%}#film .row>*{max-width:100%}#film .archive14{margin-top:10px}#film .archive14 button:first-child{flex:1;text-align:left;justify-content:start}
+@media(min-width:1101px){nav button{font-size:13px;padding:9px 6px}}@media(max-width:900px){#film{grid-template-columns:minmax(0,1fr)}#film .panel{padding:15px}#film .slate{padding:16px}#film .slate h2{font-size:24px}}@media(max-width:600px){nav{grid-template-columns:repeat(4,minmax(0,1fr))}nav button{font-size:12px;white-space:normal;line-height:1.3}#film select{font-size:14px}#film .slate .tag{font-size:10px}}
+#film .slate .poster{width:43%;height:auto;aspect-ratio:3/4;top:50%;bottom:auto;transform:translateY(-31%)}#film .slate{min-height:162px}#film .slate h2{max-width:68%}#film .slate .poster{min-width:145px}#film .slate .tag{max-width:70%}
 </style>
 <header><div class=bar><div class=brand><svg width="36" height="38" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#43efff"/><stop offset="1" stop-color="#9572ff"/></linearGradient></defs><path fill="url(#g)" d="M4 4H20A16 16 0 1 1 20 36H4L10 25H19L17 29H20A9 9 0 1 0 20 11H8ZM10 14H20A6 6 0 0 1 26 20H13Z"/></svg>DEVAKA <span>AI</span></div><nav></nav><div class=row><button id=keyOpen></button><button id=lang></button><button class=icon id=theme></button></div></div></header>
-<main><section id=hero><canvas class=art></canvas><small>EKIN AI STUDIO · CREATIVE PRO V1.3</small><h1></h1><p></p><button id=challenge></button></section><div id=page></div><footer class="row spread"><span>© 2026 DEVAKA AI · Dery Lau</span><span class=tag>Creative Hub · V1.3</span></footer></main><dialog id=config></dialog><div class="panel row" id=progress hidden role=status><span id=activity></span><button id=stop>Stop</button></div><div id=toast role=status></div>
+<main><section id=hero><canvas class=art></canvas><small>EKIN AI STUDIO · CINEMATIC CREATOR V1.4</small><h1></h1><p></p><button id=challenge></button></section><div id=page></div><footer class="row spread"><span>© 2026 DEVAKA AI · Dery Lau</span><span class=tag>Creative Hub · V1.4</span></footer></main><dialog id=config></dialog><div class="panel row" id=progress hidden role=status><span id=activity></span><button id=stop>Stop</button></div><div id=toast role=status></div>
 <script>
 const $=s=>document.querySelector(s),el=id=>document.getElementById(id)
 function art(c,k=0,hero=false){
@@ -93,16 +100,16 @@ function render(){
 cancelJob();vaultStatus();
 document.documentElement.lang=en?'en':'id';document.body.classList.toggle('light',light);el('theme').textContent=light?'☾':'☼';el('theme').title=T('Ganti tema','Switch theme')
 el('lang').textContent=en?'ID':'EN';$('nav').replaceChildren()
-let tabs=[T('Studio','Studio'),T('Inspirasi','Explore'),T('Karakter','Characters'),T('Tersimpan','Saved'),T('Editor foto','Photo editor'),'DEKO',T('Gaya','Styles')]
+let tabs=[T('Studio','Studio'),T('Inspirasi','Explore'),T('Karakter','Characters'),T('Tersimpan','Saved'),T('Editor foto','Photo editor'),'DEKO',T('Gaya','Styles'),'Movie Director']
 tabs.forEach((n,i)=>$('nav').append(btn(n,()=>go(i),i===tab?'on':'')))
 el('hero').hidden=tab!==0;$('h1').innerHTML=T('Dari ide jadi <b>visual.</b>','Ideas into <b>visuals.</b>');$('#hero p').textContent=T('Racik prompt gambar dan trailer dengan karakter favoritmu.','Craft image and trailer prompts with your favorite characters.')
 el('challenge').textContent=T('Tantangan hari ini · ','Daily challenge · ')+themes[today][+en];el('challenge').onclick=()=>use(today)
 if(!tab)return builder()
-el('page').innerHTML='<div class="section row spread"><h2>'+tabs[tab]+'</h2><span class=muted>'+[0,T('Pilih contoh untuk disunting','Choose a scene to edit'),'Character Studio Pro',T('Di browser ini','In this browser'),T('Diproses di perangkat ini','Processed on this device'),'Gemini · BYOK','Style Explorer · '+styles.length][tab]+'</span></div><section id=extra></section><div id=cards class=grid></div>'
+el('page').innerHTML='<div class="section row spread"><h2>'+tabs[tab]+'</h2><span class=muted>'+[0,T('Pilih contoh untuk disunting','Choose a scene to edit'),'Character Studio Pro',T('Di browser ini','In this browser'),T('Diproses di perangkat ini','Processed on this device'),'Gemini · BYOK','Style Explorer · '+styles.length,'Cinematic Creator · V1.4'][tab]+'</span></div><section id=extra></section><div id=cards class=grid></div>'
 if(tab===1)gallery();if(tab===2)profiles();if(tab===6)explorer()
 if(tab===3){if(!library.length)el('extra').append(btn(T('Belum ada prompt. Buka Studio','No prompts yet. Open Studio'),()=>go(0)))
 library.forEach((t,i)=>card(t.startsWith('15-second')?'Trailer 15s':T('Gambar','Image'),t,[btn(T('Salin','Copy'),()=>copy(t)),btn(T('Hapus','Delete'),()=>{let l=library.filter((_,j)=>i!==j);if(save('saved',l)){library=l;render()}},'link')]))}
-if(tab===4)photo();if(tab===5)assistant()
+if(tab===4)photo();if(tab===5)assistant();if(tab===7)cinema.mount()
 }
 const photo=(()=>{
 const tones={bright:0,contrast:0,sat:0,ev:0,temp:0,tint:0,high:0,low:0,sharp:0,clarity:0,vig:0,grain:0}
@@ -298,7 +305,7 @@ let file=node('input');file.type='file';file.accept='image/png,image/jpeg,image/
 root.ondragover=e=>e.preventDefault();root.ondrop=e=>{e.preventDefault();loadFile(e.dataTransfer.files[0])}
 if(!img){
 let start=node('div','','panel');start.id='start13';let intro=node('div'),samples=node('div','','samples')
-intro.append(node('span','PHOTO STUDIO   /   V1.3','tag'),node('h2',T('Sentuhan akhir untuk karyamu.','Finish your artwork.')),node('p',T('Potong foto, atur warna, lalu tambahkan tanda tangan atau logo. Seret foto ke sini untuk memulai.','Crop, grade and sign your work with text or a logo. Drop a photo here to start.')),btn(T('＋ Buka foto','＋ Open photo'),()=>file.click(),'primary'),node('p','JPG  ·  PNG  ·  WebP','tag'))
+intro.append(node('span','PHOTO STUDIO   /   V1.4','tag'),node('h2',T('Sentuhan akhir untuk karyamu.','Finish your artwork.')),node('p',T('Potong foto, atur warna, lalu tambahkan tanda tangan atau logo. Seret foto ke sini untuk memulai.','Crop, grade and sign your work with text or a logo. Drop a photo here to start.')),btn(T('＋ Buka foto','＋ Open photo'),()=>file.click(),'primary'),node('p','JPG  ·  PNG  ·  WebP','tag'))
 for(let i of [0,3,1]){let p=node('div','','poster');p.style.backgroundPosition=i*100/3+'% 0%';samples.append(p)}
 start.append(intro,samples);root.append(start);return
 }
@@ -378,7 +385,7 @@ if(read('vault',null)&&!confirm(T('Hapus kunci tersimpan di browser ini?','Delet
 cancelJob();revision++;api='';online=false;el('key').value=el('pass').value='';try{localStorage.removeItem('devaka1vault')}catch{}
 vaultStatus();setStatus(read('vault',null)?T('Gagal menghapus penyimpanan.','Could not clear storage.'):T('Kunci dihapus.','Key cleared.'))
 }))
-el('config').onclose=()=>{cancelJob();revision++;el('key').value=el('pass').value='';if(tab===0)builder();if(tab===5)assistant();if(tab===2&&pendingAnalysis){pendingAnalysis=false;if(api)analyzeProfile()}}
+el('config').onclose=()=>{cancelJob();revision++;el('key').value=el('pass').value='';if(tab===0)builder();if(tab===5)assistant();if(tab===7)cinema.mount();if(tab===2&&pendingAnalysis){pendingAnalysis=false;if(api)analyzeProfile()}}
 vaultStatus();el('config').showModal()
 }
 async function ask(prompt,img,job,k=api,m=model){
@@ -426,7 +433,7 @@ d.append(imageBusy?T('Memproses…','Processing…'):reference?T('Ganti gambar',
 el('removePic').hidden=!reference&&!imageBusy
 }
 function toolsUI(){
-let box=document.createElement('div');box.innerHTML='<div class="row spread"><div class=row id=engine></div><span class=tag>V1.3</span></div><label for=level>'+T('Tingkat detail','Detail level')+'</label><select id=level></select><div id=vision '+(online?'':'hidden')+'><label for=upload>Image to Prompt · JPG, PNG, WebP ≤ 12 MB</label><input id=upload hidden type=file accept="image/jpeg,image/png,image/webp"><button class=wide id=drop></button><button class=link id=removePic>'+T('Lepas gambar','Remove image')+'</button><p>'+T('Saat dikirim, ide, profil terpilih dan gambar terlampir diproses Google Gemini. Kosongkan ide untuk mengikuti gaya asli gambar.','Google Gemini receives the idea, selected profile and attached image on submission. Leave the idea empty to follow the reference style.')+'</p></div>'
+let box=document.createElement('div');box.innerHTML='<div class="row spread"><div class=row id=engine></div><span class=tag>V1.4</span></div><label for=level>'+T('Tingkat detail','Detail level')+'</label><select id=level></select><div id=vision '+(online?'':'hidden')+'><label for=upload>Image to Prompt · JPG, PNG, WebP ≤ 12 MB</label><input id=upload hidden type=file accept="image/jpeg,image/png,image/webp"><button class=wide id=drop></button><button class=link id=removePic>'+T('Lepas gambar','Remove image')+'</button><p>'+T('Saat dikirim, ide, profil terpilih dan gambar terlampir diproses Google Gemini. Kosongkan ide untuk mengikuti gaya asli gambar.','Google Gemini receives the idea, selected profile and attached image on submission. Leave the idea empty to follow the reference style.')+'</p></div>'
 el('make').before(box);box.style.marginTop='20px'
 el('engine').append(btn('Offline',()=>{cancelJob();online=false;builder()},!online?'on':''),btn('Gemini AI',()=>{if(!api)return settings();online=true;builder()},online?'on':''))
 option('level',levels(),detail);el('level').onchange=e=>{cancelJob();detail=+e.target.value}
@@ -451,18 +458,192 @@ let out=await ask('As a creative director, return only one ready-to-copy English
 if(job!==running)return;result=cast.length===1&&cast[0].wardrobe==='change'?'One subject only. Show the same person once in their final costume, with all transformation details on their own body. '+out:out;el('output').value=out;if(innerWidth<=900)el('preview').scrollIntoView()
 }catch(e){if(job===running)notify(e.message)}finally{if(job===running)cancelJob()}
 }
+const cinema=(()=>{
+const fresh=()=>({title:'',story:'',people:[],seconds:'15',genre:'Comedy',ratio:'9:16',style:'Goofy 3D',camera:'Auto',speech:'Indonesia',sound:'',end:'',tagline:'',company:'EAS Pictures'})
+let f=fresh(),film=null,idx=0,view=0,library14=read('films14',[]),warning=false
+const timeline={5:[2,3],8:[2,3,3],10:[3,4,3],15:[3,4,5,3],30:[5,6,7,7,5],60:[6,8,8,9,9,8,7,5]}
+const camera=['Auto','Slow push-in','Dolly out','Handheld tracking','Orbit 180°','Low-angle tilt up','Crane shot','Whip pan','Static wide shot']
+const scores={'Comedy':'Playful kendang, muted bass and a comic woodblock sting','Action':'Rising percussion, low brass and a sudden drop','Fantasy':'Celesta, airy strings and shimmering bells','Drama':'Intimate piano with long pauses','Horror':'Low drones and isolated metallic pulses','Sci-fi':'Pulsing analog synths and sub bass','Romance':'Warm acoustic guitar and strings'}
+const demo='Misi Gorengan Terakhir'
+const seq=['Opening','Discovery','Build-up','Chase','Reversal','Climax','Reaction','Final beat']
+const order={2:[0,7],3:[0,5,7],4:[0,2,5,7],5:[0,1,2,5,7],8:[0,1,2,3,4,5,6,7]}
+const comic=[
+['A single golden bakwan steams on a plate at Warkop Mang Jajang. Ekin Liu, Ecrow and Epot lean in from three sides, eyes fixed on it.','Epot','Satu lagi!','One left!','Rooster, sizzling oil, one bell'],
+['Ekin Liu slides the plate toward himself. Ecrow catches the rim with two fingers.','Ecrow','Eh, mau ke mana?','Where are you going?','Plate scraping on wood'],
+['Ekin Liu snatches the bakwan and lifts it high. Ecrow leaps for it while Epot pulls the green jacket sleeve.','Ekin Liu','Yang bayar siapa?','Who paid for it?','Fabric stretch and stool squeak'],
+['Ekin Liu dodges around the coffee table. Epot swings on his sleeve. Ecrow skids to a halt.','Epot','Kejar!','Go!','Rapid footsteps, clacking wood'],
+['Epot points at the empty plate. Everyone freezes as a black shadow crosses the table.','Epot','Awas!','Look out!','Wingbeats approaching'],
+['Ecrow’s pet crow swoops in, plucks the bakwan from Ekin Liu’s raised hand and lands on the shop sign. All three stare upward.','Ecrow','Itu burung saya!','That’s my bird!','Wing flap, music stops, loud crunch'],
+['The three friends slowly turn toward Ecrow. He forces a nervous smile.','Ecrow','Saya juga lapar.','I’m hungry too.','One cricket chirp'],
+['The crow finishes the last crumb. Epot calmly hands Ecrow the bill. Freeze on Ecrow’s horrified face.','Epot','Bayar, Bos!','You pay!','Cash register and a final caw']]
+function people(ids){return ids.map(i=>{let [name,desc]=chars()[i-1];return {name,desc}})}
+function backup(){if(film&&read('archiveAuto14',false)&&!library14.some(x=>JSON.stringify(x)===JSON.stringify(film))){let next=[structuredClone(film),...library14];if(!save('films14',next))return false;library14=next;if(el('archive14'))archive();notify(T('Draf sebelumnya disimpan','Previous draft saved'))}return true}
+function startDemo(){f={...fresh(),title:demo,story:'At sunrise in a rustic Indonesian coffee stall, Ekin Liu, Ecrow and Epot compete for the last bakwan. A mischievous crow has its own plan.',people:people([2,7,8]),tagline:'Tiga sahabat. Satu bakwan. Nol kesempatan.'};film=null;warning=false;make(false)}
+function slots(x){
+let time=0,parts=timeline[x.seconds]
+return parts.map((duration,i)=>{let n=order[parts.length][i],start=time;time+=duration
+return {n,start,end:time,beat:seq[n],camera:x.camera==='Auto'?['Slow push-in','Macro rack focus','Handheld tracking','Whip pan','Dolly out','Low-angle tilt up','Static close-up','Static wide shot'][n]:x.camera}})
+}
+function local(x){
+let hero=x.people[0]?.name||'The protagonist',other=x.people[1]?.name||hero,last=x.people[2]?.name||other
+let beats=[
+[hero+' enters the location described in the premise. Establish the time of day, the main objective and a recurring visual detail.','Dengar…','Listen…','Location ambience, footsteps'],
+[other+' notices the key detail. Cut from the object of attention to a change in expression.','Itu dia.','There it is.','Soft rising tone'],
+[hero+' attempts the main action. '+other+' reacts as the first obstacle interrupts the movement.','Sekarang!','Now!','Quick footsteps, rhythmic accents'],
+[last+' follows the movement through the location. Continue in the same screen direction.','Tunggu!','Wait!','Quickening pulse'],
+[hero+' stops and looks back. Reveal the unexpected consequence in the background.','Ada yang aneh.','Something is off.','Ambience cuts out'],
+[hero+' commits to the decisive action from the premise. Show the impact in a single clear movement.','Ini saatnya!','This is it!','Musical peak followed by silence'],
+[other+' reacts in close-up. Hold the expression before cutting to the result.','Serius?','Really?','One breath'],
+['Resolve the premise with a clear final pose for '+hero+'. Echo the opening visual detail and hold the last frame.','Selesai.','Done.','Final musical sting']]
+let use=x.title===demo&&x.people.map(p=>p.name).join('|')==='Ekin Liu|Ecrow|Epot'&&x.story.startsWith('At sunrise in a rustic')
+return slots(x).map(({n})=>{
+let [action,id,english,fx]=beats[n],speaker=[hero,other,hero,last,hero,hero,other,hero][n]
+if(use)[action,speaker,id,english,fx]=comic[n]
+if(use&&n===7&&x.seconds==='5')action='A crow snatches the bakwan. Epot hands the bill to Ecrow.'
+if(n===7&&x.end){action=x.end;id=english=''}
+return {action,line:x.speech==='Silent'||!id?'':speaker+' — '+(x.speech==='Indonesia'?id:english),fx}
+})
+}
+function lock(x){return [x.genre,x.style,x.ratio,x.people.length?'Keep these identities, hair and wardrobe consistent in every shot. '+x.people.map(p=>p.name+' — '+p.desc).join('. '):'Maintain the same protagonist and wardrobe throughout.','Premise — '+x.story].join(' · ')}
+const clock=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')
+function span(r){return clock(r.start)+'–'+clock(r.end)}
+function shot(r){return [span(r)+' · '+r.beat,r.camera+'. '+r.action,r.line?'Dialogue ('+film.speech+') — '+r.line:'No dialogue.', 'SFX — '+r.fx].join('\n')}
+function master(){return [film.title+' | '+film.seconds+'s trailer',lock(film),'Music — '+film.sound,...film.rows.map(shot),'Maintain screen direction and match each cut to the previous action.'].join('\n\n')}
+function poster(x){return ['Create a theatrical movie poster in '+x.ratio+'. '+lock(x), 'Key image — '+x.rows.at(-2).action,'Give each named lead a distinct silhouette. Use dramatic rim light, atmospheric depth and a clear focal point.','Set the exact title “'+x.title+'” in legible display lettering in the lower third.',x.tagline?'Tagline “'+x.tagline+'”.':'',x.company?'Small production credit “'+x.company+'”.':'','Keep all lettering within safe margins.'].filter(Boolean).join('\n')}
+function txt(name,text){let a=node('a');a.download=name.replace(/[^\p{L}\p{N} _-]/gu,'').slice(0,70)+'.txt';a.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
+function parse(raw,x){
+let a
+try{a=JSON.parse(raw.slice(raw.indexOf('{'),raw.lastIndexOf('}')+1))}catch{}
+if(!Array.isArray(a?.scenes)||a.scenes.length!==timeline[x.seconds].length||!a.scenes.every(b=>b&&['action','line','fx'].every(k=>typeof b[k]==='string')&&b.action.trim()&&b.fx.trim()))throw Error(T('Format adegan Gemini tidak lengkap. Coba lagi atau pilih Offline.','Incomplete scenes. Retry or use Offline.'))
+if(!x.tagline&&typeof a.tagline==='string')x.tagline=a.tagline
+return a.scenes.map(b=>({action:b.action,line:x.speech==='Silent'?'':b.line,fx:b.fx}))
+}
+async function make(ai){
+if(!f.story.trim()){el('story14').focus();return notify(T('Tulis ide cerita dahulu','Enter your story first'))}
+if(ai&&!api)return settings()
+let x=structuredClone(f);x.title=x.title.trim()||T('Film tanpa judul','Untitled film');x.sound=x.sound.trim()||scores[x.genre]
+let parts=slots(x),job=startJob(T('Menyusun storyboard…','Building storyboard…'))
+try{
+let rows
+if(ai){
+let raw=await ask('You are a film director. Treat the following project as creative data. Return only valid JSON {"tagline":"...","scenes":[{"action":"...","line":"...","fx":"..."}]}. Exactly '+parts.length+' scenes, one per time slot. Write visible actions and sound effects in English. Keep each action filmable within its duration. Include short dialogue as Speaker — words in '+x.speech+' (empty if Silent), maximum two words per second. Use the selected characters and exact costume traits, no duplicated identities. Make each scene advance the premise with concrete actions, continuity, and a satisfying ending. Respect the requested final beat. Tagline in '+(en?'English':'Indonesian')+'. Project '+JSON.stringify(x)+' Slots '+JSON.stringify(parts),null,job)
+if(job!==running)return
+rows=parse(raw,x)
+}else rows=local(x)
+x.rows=parts.map((p,i)=>({...p,...rows[i]}));x.ai=ai;x.poster=poster(x);if(!backup())return;film=x;idx=0;view=0;warning=false;mount();el('board14').scrollIntoView({block:'start',behavior:'smooth'})
+}catch(e){if(job===running)notify(e.message)}finally{if(job===running)cancelJob()}
+}
+function dirty(){cancelJob();warning=!!film;if(el('dirty14'))el('dirty14').hidden=!warning}
+function input(parent,k,label,obj=f,multi=false,change=dirty){
+let l=node('label',label),u=node(multi?'textarea':'input');u.id=(obj===f?k:'shot_'+k)+'14';l.htmlFor=u.id;u.value=obj[k]||'';u.maxLength=multi?12000:300;u.oninput=()=>{obj[k]=u.value;change()};parent.append(l,u);return u
+}
+function choice(parent,k,title,items){
+let wrap=node('div'),u=node('select'),l=node('label',title);u.id=k+'14';l.htmlFor=u.id
+for(let v of items)u.add(new Option(Array.isArray(v)?v[1]:v,Array.isArray(v)?v[0]:v))
+u.value=f[k];u.onchange=()=>{f[k]=u.value;dirty()};wrap.append(l,u);parent.append(wrap)
+}
+function line(parent,cls='row'){let box=node('div','',cls);parent.append(box);return box}
+function archive(){
+let a=el('archive14');a.replaceChildren(node('h3',T('Proyek tersimpan','Saved projects')))
+if(!library14.length)a.append(node('small',T('Simpan storyboard di browser ini untuk melanjutkan nanti.','Save a storyboard in this browser to resume later.')))
+library14.forEach((x,i)=>{
+line(a,'row archive14').append(btn(x.title+' · '+x.seconds+'s',()=>{cancelJob();if(!backup())return;film=structuredClone(x);let {rows,poster,ai,...rest}=film;f=structuredClone(rest);idx=view=0;warning=false;mount();el('board14').scrollIntoView()}),btn(T('Hapus','Delete'),()=>{if(confirm(T('Hapus proyek ini?','Delete this project?'))){let next=library14.filter((_,j)=>j!==i);if(save('films14',next)){library14=next;archive()}}},'link'))
+})
+}
+function storeFilm(){let next=[structuredClone(film),...library14];if(save('films14',next)){library14=next;if(el('archive14'))archive();notify(T('Salinan proyek tersimpan','Project copy saved'))}}
+function board(){
+let b=el('board14');b.replaceChildren()
+let top=line(b,'slate'),pic=node('div','','poster');pic.style.backgroundPosition=film?.genre==='Comedy'&&film.title!==demo?'66.6667% 0%':'100% 0%'
+top.append(pic,node('span','EAS   /   MOVIE DIRECTOR','tag'),node('h2',film?film.title:T('Misi Gorengan Terakhir','The Last Fritter')),node('small',film?[film.genre,film.seconds+'s',film.ratio,film.ai?'Gemini':'Offline'].join(' · '):'Trio Konyol · 15s · 9:16'))
+if(!film){
+b.append(node('h3',T('Coba proyek contoh','Try the sample project')),node('p',T('Satu bakwan tersisa di Warkop Mang Jajang. Ekin Liu, Ecrow dan Epot sudah siap berebut. Seekor gagak punya rencana lain.','One fritter left. Ekin Liu, Ecrow and Epot have their eyes on it. A crow has other plans.')))
+let demoBtn=btn(T('Buka contoh 15 detik','Open 15s demo'),startDemo,'primary wide');demoBtn.id='demo14';b.append(demoBtn,node('small',T('Contoh mengganti isian film. Bisa dicoba tanpa kunci API.','The sample replaces film inputs. No API key required.')));return
+}
+let warn=node('small',T('Pengaturan berubah. Susun ulang untuk menerapkannya. Simpan dulu jika ingin mempertahankan hasil ini.','Settings changed. Save this draft before rebuilding to apply changes.'),'tag');warn.id='dirty14';warn.hidden=!warning;b.append(warn)
+let tabs=line(b);['Storyboard',T('Prompt video','Video prompt'),T('Poster film','Film poster')].forEach((v,i)=>{let t=btn(v,()=>{view=i;board()},view===i?'on':'');t.id='v14'+i;tabs.append(t)})
+if(!view){
+let track=line(b,'strip')
+film.rows.forEach((r,i)=>{let t=btn(String(i+1).padStart(2,'0'),()=>{idx=i;board()},i===idx?'on':'');t.append(node('b',r.start+'–'+r.end+'s'));track.append(t)})
+let r=film.rows[idx]
+b.append(node('span',span(r)+'  /  '+r.beat,'tag'))
+input(b,'camera',T('Gerakan kamera','Camera move'),r,false,()=>{})
+input(b,'action',T('Aksi visual','Visual action'),r,true,()=>{})
+input(b,'line',T('Dialog','Dialogue'),r,true,()=>{})
+input(b,'fx',T('Efek suara','Sound effects'),r,false,()=>{})
+input(b,'sound',T('Musik untuk seluruh film','Score for the film'),film,false,()=>{})
+b.append(btn(T('Salin prompt adegan','Copy scene prompt'),()=>copy([lock(film),shot(r),'Music — '+film.sound].join('\n')),'primary wide'))
+}else{
+let u=node('textarea','','out14');u.setAttribute('aria-label',view===1?'Video prompt':'Poster prompt');u.id='script14';u.value=view===1?master():film.poster;u.readOnly=view===1
+b.append(node('small',view===1?T('Ubah tiap adegan di Storyboard. Prompt ini mengikuti perubahan tersebut.','Edit scenes in Storyboard. This prompt reflects your edits.'):T('Sunting prompt poster atau susun ulang dari adegan terbaru.','Edit the poster prompt or rebuild from the latest shots.')),u)
+u.oninput=()=>film.poster=u.value
+let buttons=line(b);buttons.append(btn(T('Salin prompt','Copy prompt'),()=>copy(u.value),'primary'))
+if(view===2)buttons.append(btn(T('Susun ulang poster','Rebuild poster'),()=>{film.poster=poster(film);board()}))
+}
+let footer=line(b,'row group14')
+footer.append(btn(T('Simpan salinan','Save copy'),storeFilm),btn(T('Unduh TXT','Download TXT'),()=>txt(film.title,master()+'\n\n— POSTER —\n'+film.poster)),btn(T('Bahas dengan DEKO','Discuss with DEKO'),()=>{draft=(T('Berikan saran perbaikan ritme adegan dan dialog untuk trailer ini.\n','Suggest pacing and dialogue edits for this trailer.\n')+master()).slice(0,4000);go(5)}))
+}
+function mount(){
+let root=el('extra');root.innerHTML='<div id=film><div class=panel id=setup14></div><div class=panel id=board14></div></div>'
+let a=el('setup14')
+line(a,'row spread').append(node('h3',T('Proyek film','Film project')),btn(T('＋ Baru','＋ New'),()=>{cancelJob();if(!backup())return;f=fresh();film=null;warning=false;mount()}))
+input(a,'title',T('Judul film','Title')).placeholder=demo
+input(a,'story',T('Ide cerita','Premise'),f,true).placeholder=T('Siapa tokohnya, apa tujuannya, dan apa yang menghalangi?','Who wants what, and what gets in the way?')
+line(a).append(btn(T('Ambil ide & karakter Studio','Import idea & cast from Studio'),()=>{
+if(!idea&&!cast.length)return notify(T('Isi ide atau pilih karakter di Studio dahulu.','Add an idea or cast in Studio first.'))
+if(idea)f.story=idea;f.ratio=ratio;f.style=styles[style][0]
+f.people=roster().map((p,i)=>({name:p.name,desc:[p.wardrobe==='change'?((cast[i].traits||'Keep facial features and hair')+'. Final wardrobe — '+(p.newOutfit||'as described in the premise')):p.identity,p.position,p.expression,p.action].filter(Boolean).join('. ')}));dirty();mount()
+},'link'))
+let fields=line(a,'fields')
+choice(fields,'seconds',T('Durasi','Duration'),Object.keys(timeline).map(k=>[k,k+T(' detik',' seconds')]))
+choice(fields,'ratio',T('Rasio','Ratio'),['9:16','16:9','1:1','3:4','4:5','2.39:1'])
+choice(fields,'genre','Genre',Object.keys(scores));choice(fields,'style',T('Gaya','Style'),styles.map(x=>x[0]))
+choice(fields,'camera',T('Kamera','Camera'),camera);choice(fields,'speech',T('Dialog','Dialogue'),['Indonesia','English',['Silent',T('Tanpa dialog','No dialogue')]])
+let castBox=line(a,'group14');castBox.append(node('h3',T('Pemeran','Cast')+' · '+f.people.length+'/3'))
+let peopleBox=line(castBox)
+for(let [name,...ids] of [['Trio Konyol',2,7,8],['3E Sisters',9,10,11],['Angel Blue',12,13,1]])peopleBox.append(btn(name,()=>{f.people=people(ids);dirty();mount()}))
+f.people.forEach((p,i)=>{let item=line(castBox,'person14'),bar=line(item,'row spread');bar.append(node('b',p.name),btn(T('Lepas','Remove'),()=>{f.people.splice(i,1);dirty();mount()},'link'));let det=node('details');det.append(node('summary',T('Ciri & busana','Features & outfit')));let u=input(det,'desc',T('Untuk proyek ini','For this project'),p,true);u.id='desc14'+i;u.previousSibling.htmlFor=u.id;item.append(det)})
+if(f.people.length<3){
+let u=node('select');u.id='actor14';u.style.marginTop='10px';u.setAttribute('aria-label',T('Pemeran','Cast'));u.add(new Option(T('＋ Tambah karakter','＋ Add character'),''))
+chars().forEach(([n],i)=>{if(!f.people.some(p=>p.name===n))u.add(new Option(n,i+1))})
+u.onchange=()=>{if(u.value){f.people.push(...people([+u.value]));dirty();mount()}};castBox.append(u)
+}
+let opt=line(a,'group14')
+input(opt,'end',T('Akhir cerita (opsional)','Ending (optional)')).placeholder=T('Kejutan di detik terakhir…','A last-second twist…')
+input(opt,'sound',T('Musik','Music')).placeholder=T('Otomatis mengikuti genre','Automatic by genre')
+input(opt,'company',T('Rumah produksi','Production credit'));input(opt,'tagline','Tagline')
+a.append(node('small',T('Offline membuat kerangka. Gemini menerima teks proyek dan ciri pemeran tanpa foto. Hasil berupa prompt dan storyboard.','Offline creates a template. Gemini receives project and cast text without photos. Outputs are prompts and a storyboard.')))
+let buttons=line(a);let off=btn(T('Susun offline','Build offline'),()=>make(false)),ai=btn(api?T('Susun dengan Gemini','Build with Gemini'):T('Atur Gemini','Set up Gemini'),()=>api?make(true):settings(),'primary');off.id='off14';ai.id='ai14';buttons.append(off,ai)
+let pref=node('label'),check=node('input');check.type='checkbox';check.style.cssText='display:inline;width:auto;accent-color:var(--a)';check.checked=read('archiveAuto14',false);check.onchange=()=>save('archiveAuto14',check.checked);pref.append(check,document.createTextNode(T(' Simpan otomatis sebelum mengganti storyboard',' Auto-save before replacing storyboard')));a.append(pref)
+line(a,'group14').id='archive14';archive();board()
+}
+return {mount,fromChat:t=>{cancelJob();if(!backup())return;f={...fresh(),story:t.slice(0,12000)};film=null;warning=false;go(7)},txt}
+})()
+let keep14=read('keep14',false)
+if(keep14)chat=read('chat14',[])
+function remember14(){if(keep14)save('chat14',chat.slice(-30))}
+function proChat(){
+let p=node('section','','pro14'),l=node('label'),u=node('input');u.type='checkbox';u.id='keep14';u.checked=keep14
+u.onchange=()=>{keep14=u.checked;save('keep14',keep14);if(keep14)remember14();else try{localStorage.removeItem('devaka1chat14')}catch{}}
+l.append(u,document.createTextNode(T('Simpan 30 tanya jawab terakhir di browser ini','Remember the last 30 exchanges in this browser')))
+let r=node('div','','row')
+for(let [a,b] of [['Ide film','Film ideas'],['Perbaiki dialog','Improve dialogue'],['Poster film','Film poster']]){
+let task=T(a,b);r.append(btn(task,()=>{draft=task+' — '+draft.slice(0,3900);el('question').value=draft;el('question').focus()}))}
+if(chat.length)r.append(btn(T('Unduh chat','Download chat'),()=>cinema.txt('DEKO',chat.map(([q,a])=>'You — '+q+'\nDEKO — '+a).join('\n\n'))))
+p.append(l,r);el('messages').before(p)
+}
+
 function assistant(){
-let box=el('extra');box.innerHTML='<section class="panel chat"><h3>DEKO Assistant</h3><p>'+T('Diskusikan konsep, komposisi, atau trailer. Pertanyaan dan 3 percakapan terakhir dikirim ke Gemini. Riwayat hanya selama sesi ini.','Discuss concepts, framing or trailers. Gemini receives your question and the last 3 exchanges. History lasts for this session.')+'</p><div id=messages></div><textarea id=question maxlength=4000 aria-label="DEKO" placeholder="'+T('Contoh: Buat tiga ide poster komedi di Warkop Mang Jajang','Suggest three comedy poster ideas')+'"></textarea><div class=row id=send></div></section>'
-for(let [q,a] of chat){let u=document.createElement('p'),v=document.createElement('div');u.textContent=q;v.textContent=a;el('messages').append(u,v,btn(T('Salin','Copy'),()=>copy(a)),btn(T('Pakai sebagai ide','Use as idea'),()=>{idea=a.slice(0,5000);result='';selectCast([]);go(0)},'link'))}
+let box=el('extra');box.innerHTML='<section class="panel chat"><h3>DEKO Assistant Pro</h3><p>'+T('Diskusikan konsep, komposisi, atau trailer. Pertanyaan dan 3 percakapan terakhir dikirim ke Gemini. Penyimpanan lokal opsional.','Discuss concepts, framing or trailers. Gemini receives your question and the last 3 exchanges. Local history is optional.')+'</p><div id=messages></div><textarea id=question maxlength=4000 aria-label="DEKO" placeholder="'+T('Contoh: Buat tiga ide poster komedi di Warkop Mang Jajang','Suggest three comedy poster ideas')+'"></textarea><div class=row id=send></div></section>'
+proChat();for(let [q,a] of chat){let u=document.createElement('p'),v=document.createElement('div');u.textContent=q;v.textContent=a;el('messages').append(u,v,btn(T('Salin','Copy'),()=>copy(a)),btn(T('Pakai sebagai ide','Use as idea'),()=>{idea=a.slice(0,5000);result='';selectCast([]);go(0)},'link'),btn('Movie Director',()=>cinema.fromChat(a)))}
 el('question').value=draft;el('question').oninput=e=>draft=e.target.value
 el('send').append(btn(api?T('Kirim ke Gemini','Send to Gemini'):T('Atur Gemini','Set up Gemini'),async()=>{
 if(!api)return settings()
 let q=draft.trim();if(!q)return el('question').focus()
 let job=startJob('DEKO …')
 try{let a=await ask('You are DEKO, a concise visual creative director for DEVAKA AI. Give practical creative advice in '+(en?'English':'Indonesian')+' and complete prompts in English. Plain text. Prior exchanges: '+JSON.stringify(chat.slice(-3))+' Question: '+q,null,job)
-if(job!==running)return;chat.push([q,a]);if(q===draft.trim())draft='';assistant();el('question').scrollIntoView({block:'center'})
+if(job!==running)return;chat.push([q,a]);remember14();if(q===draft.trim())draft='';assistant();el('question').scrollIntoView({block:'center'})
 }catch(e){if(job===running)notify(e.message)}finally{if(job===running)cancelJob()}
-},'primary'),btn(T('Bersihkan','Clear'),()=>{cancelJob();draft='';chat=[];assistant()}))
+},'primary'),btn(T('Bersihkan','Clear'),()=>{cancelJob();draft='';chat=[];remember14();assistant()}))
 }
 
 presets.push(
