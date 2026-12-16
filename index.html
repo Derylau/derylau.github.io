@@ -1,248 +1,104 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DEVAKA AI Image Generator</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body class="light-mode">
-    <div class="container">
-        <header class="header">
-            <div class="logo-container">
-                <img src="assets/logo.png" alt="DEVAKA AI Logo" class="logo">
-                <h1>DEVAKA AI <span>Image Generator</span></h1>
-            </div>
-            <div class="header-controls">
-                <div class="language-switch">
-                    <button id="lang-en" class="active">EN</button>
-                    <button id="lang-id">ID</button>
-                </div>
-                <button id="theme-toggle" class="theme-toggle">
-                    <i class="fas fa-moon"></i>
-                </button>
-            </div>
-        </header>
-        
-        <div class="generator-container glass">
-            <div class="input-section">
-                <div class="prompt-section">
-                    <textarea id="prompt-input" placeholder="Describe the image you want to generate..."></textarea>
-                    <div class="prompt-controls">
-                        <button id="enhance-prompt" class="small-btn"><i class="fas fa-magic"></i> Enhance</button>
-                        <button id="random-prompt" class="small-btn"><i class="fas fa-random"></i> Random</button>
-                    </div>
-                </div>
-                
-                <div class="negative-prompt">
-                    <textarea id="negative-prompt" placeholder="What you don't want in the image..."></textarea>
-                </div>
-                
-                <div class="advanced-controls">
-                    <div class="accordion">
-                        <div class="accordion-header">
-                            <h3>Model & Style</h3>
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                        <div class="accordion-content">
-                            <div class="control-group">
-                                <label for="model">AI Model:</label>
-                                <select id="model">
-                                    <option value="auto">Default (Auto)</option>
-                                    <option value="gpt-image">GPT-Image</option>
-                                    <option value="flux">Flux</option>
-                                    <option value="turbo">Turbo</option>
-                                    <option value="dall-e-3">DALL-E 3</option>
-                                    <option value="midjourney">Midjourney</option>
-                                    <option value="stable-diffusion">Stable Diffusion</option>
-                                </select>
-                            </div>
-                            
-                            <div class="control-group">
-                                <label for="style">Style:</label>
-                                <select id="style">
-                                    <option value="default">Default</option>
-                                    <option value="realistic">Realistic</option>
-                                    <option value="digital-art">Digital Art</option>
-                                    <option value="anime">Anime Style</option>
-                                    <option value="macro-photography">Macro Photography</option>
-                                    <option value="watercolor">Watercolor</option>
-                                    <option value="air-brush">Air Brush</option>
-                                    <option value="3d-render">3D Render</option>
-                                    <option value="surrealism">Surrealism</option>
-                                    <option value="3d-disney">3D Disney Character</option>
-                                    <option value="studio-ghibli">Studio Ghibli</option>
-                                    <option value="cartoon">Cartoon</option>
-                                    <option value="graffiti">Graffiti Art</option>
-                                    <option value="pixel-art">Pixel Art</option>
-                                    <option value="steampunk">Steampunk</option>
-                                    <option value="cyberpunk">Cyberpunk</option>
-                                    <option value="psychedelic">Psychedelic</option>
-                                    <option value="fractal">Fractal</option>
-                                    <option value="macabre">Macabre</option>
-                                    <option value="sanctuary">Sanctuary</option>
-                                </select>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="accordion">
-                        <div class="accordion-header">
-                            <h3>Image Settings</h3>
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                        <div class="accordion-content">
-                            <div class="control-group">
-                                <label for="aspect-ratio">Aspect Ratio:</label>
-                                <select id="aspect-ratio">
-                                    <option value="1:1">Square (1:1)</option>
-                                    <option value="4:3">Standard (4:3)</option>
-                                    <option value="16:9">Widescreen (16:9)</option>
-                                    <option value="9:16">Portrait (9:16)</option>
-                                    <option value="3:2">Classic (3:2)</option>
-                                    <option value="2:3">Tall (2:3)</option>
-                                    <option value="custom">Custom</option>
-                                </select>
-                            </div>
-                            
-                            <div class="dimensions-container">
-                                <div class="control-group">
-                                    <label for="width">Width:</label>
-                                    <input type="number" id="width" value="1024" min="1024" max="3840">
-                                </div>
-                                
-                                <div class="control-group">
-                                    <label for="height">Height:</label>
-                                    <input type="number" id="height" value="1024" min="1024" max="3840">
-                                </div>
-                            </div>
-                            
-                            <div class="control-group">
-                                <label for="steps">Steps:</label>
-                                <input type="range" id="steps" min="50" max="100" value="70">
-                                <span id="steps-value">70</span>
-                            </div>
-                            
-                            <div class="control-group">
-                                <label for="seed">Seed:</label>
-                                <input type="number" id="seed" value="12345">
-                                <button id="random-seed" class="small-btn"><i class="fas fa-dice"></i></button>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="accordion">
-                        <div class="accordion-header">
-                            <h3>Advanced Settings</h3>
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                        <div class="accordion-content">
-                            <div class="control-group checkbox">
-                                <input type="checkbox" id="hd" checked>
-                                <label for="hd">HD Quality</label>
-                            </div>
-                            
-                            <div class="control-group checkbox">
-                                <input type="checkbox" id="enhance" checked>
-                                <label for="enhance">Enhance</label>
-                            </div>
-                            
-                            <div class="control-group checkbox">
-                                <input type="checkbox" id="nsfw" checked>
-                                <label for="nsfw">Safe Content (SFW)</label>
-                            </div>
-                            
-                            <div class="control-group">
-                                <label for="lighting">Lighting Effect:</label>
-                                <select id="lighting">
-                                    <option value="default">Default</option>
-                                    <option value="hdr">HDR</option>
-                                    <option value="ultra-detail">Detail Ultra</option>
-                                    <option value="cinematic">Cinematic Lighting</option>
-                                    <option value="neon">Neon Glow</option>
-                                    <option value="photorealistic">Photorealistic</option>
-                                    <option value="drama">Drama Light</option>
-                                    <option value="night">Night Mode</option>
-                                </select>
-                            </div>
-                            
-                            <div class="control-group">
-                                <label for="color-palette">Color Palette:</label>
-                                <select id="color-palette">
-                                    <option value="default">Default</option>
-                                    <option value="vibrant">Vibrant</option>
-                                    <option value="pastel">Pastel</option>
-                                    <option value="monochrome">Monochrome</option>
-                                    <option value="warm">Warm Tones</option>
-                                    <option value="cool">Cool Tones</option>
-                                    <option value="rgb">RGB</option>
-                                </select>
-                            </div>
-                            
-                            <div class="control-group">
-                                <label for="composition">Composition:</label>
-                                <select id="composition">
-                                    <option value="default">Default</option>
-                                    <option value="close-up">Close-up</option>
-                                    <option value="wide-shot">Wide Shot</option>
-                                    <option value="askew-view">Askew View</option>
-                                    <option value="macro">Macro</option>
-                                    <option value="aerial">Aerial</option>
-                                    <option value="low-angle">Low View Angle</option>
-                                    <option value="drone">Drone Wide Angle</option>
-                                </select>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <button id="generate-btn" class="generate-btn">
-                    <i class="fas fa-bolt"></i> Generate Image
-                </button>
-                
-                <div class="history-section">
-                    <div class="history-header">
-                        <h3>Prompt History</h3>
-                        <button id="clear-history" class="small-btn"><i class="fas fa-trash"></i> Clear</button>
-                    </div>
-                    <ul id="history-list"></ul>
-                </div>
-            </div>
-            
-            <div class="output-section">
-                <div class="image-placeholder" id="image-container">
-                    <p>Your generated image will appear here</p>
-                </div>
-                <div class="loading" id="loading" style="display: none;">
-                    <div class="cyber-spinner"></div>
-                    <p class="loading-text">DEVAKA AI LOADING</p>
-                </div>
-                
-                <div class="output-controls" id="output-controls" style="display: none;">
-                    <button id="download-btn" class="action-btn"><i class="fas fa-download"></i> Download</button>
-                    <button id="save-btn" class="action-btn"><i class="fas fa-save"></i> Save</button>
-                    <div class="social-share">
-                        <button class="share-btn facebook"><i class="fab fa-facebook-f"></i></button>
-                        <button class="share-btn twitter"><i class="fab fa-twitter"></i></button>
-                        <button class="share-btn whatsapp"><i class="fab fa-whatsapp"></i></button>
-                        <button class="share-btn tiktok"><i class="fab fa-tiktok"></i></button>
-                    </div>
-                </div>
-                
-                <div class="image-grid" id="image-grid">
-                    <!-- Generated images will appear here -->
-                </div>
-            </div>
-        </div>
-        
-        <footer class="footer">
-            <p>Copyright &copy; 2025 DEVAKA AI GENERATOR</p>
-            <p>Powered by Pollinations API | Developed by Dery Lau</p>
-            <p>Thanks to Github & Cloudflare & DeepSeek</p>
-        </footer>
-    </div>
-
-    <script src="script.js"></script>
-</body>
-</html>
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>DEVAKA AI • Creative Hub</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 Arial,sans-serif;--bg:#090c16;--fg:#f5f6ff;--card:#121727;--line:#283047;--dim:#adb6d0;--a:#6ce5fa;--input:#0c1120}body.light{--bg:#f1f5fb;--fg:#182038;--card:white;--line:#d1d8ec;--dim:#52617c;--a:#006684;--input:#f7f9ff}
+header{border-bottom:1px solid var(--line)}main,.bar{width:min(1150px,92%);margin:auto}.bar,.row,nav,.brand{display:flex;align-items:center;gap:12px}.bar{min-height:76px;justify-content:space-between}.brand{font-size:20px;font-weight:800;letter-spacing:1px;gap:8px}.brand span{color:var(--a)}button,a,select,input,textarea{font:inherit;color:inherit;border-radius:11px}button,a{display:inline-flex;align-items:center;justify-content:center;background:var(--card);padding:10px 15px;border:1px solid var(--line);font-size:14px;font-weight:600;cursor:pointer;text-decoration:none;gap:8px}button:hover,a:hover{border-color:var(--a);color:var(--a)}nav button{background:none;border:0;color:var(--dim);padding:9px 12px}nav .on,.on{color:var(--a);background:color-mix(in srgb,var(--a) 10%,transparent)}main{padding:28px 0}#hero{position:relative;isolation:isolate;overflow:hidden;border-radius:22px;padding:32px 4%;background:#121732;color:white;border:1px solid #313959}canvas.art{position:absolute;width:100%;height:100%;inset:0;z-index:-1}h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,4vw,52px);line-height:1.13;letter-spacing:-1.8px;margin:10px 0 14px}h1 b{color:#7cecff}small,.muted,p,footer{color:var(--dim)}#hero small,.eyebrow{font:bold 12px monospace;letter-spacing:2px;color:#86ecff}#hero p{color:#d5daf2;max-width:490px}h2{font-size:23px;letter-spacing:-.6px}h3{font-size:18px}.row{flex-wrap:wrap}.spread{justify-content:space-between}.section{margin:27px 0 15px}.grid,.cols,.fields{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}.cols{grid-template-columns:1.2fr 1fr;align-items:start}.fields{grid-template-columns:1fr 1fr;gap:14px}.panel,article{padding:23px;border:1px solid var(--line);border-radius:18px;background:var(--card);min-width:0}label{display:block;font-size:14px;font-weight:bold;margin:16px 0 7px}textarea,select,input{display:block;background:var(--input);width:100%;padding:12px 14px;border:1px solid var(--line);min-width:0}select{appearance:none;padding-right:32px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10'%3E%3Cpath d='M2 2L7 7L12 2' fill='none' stroke='%238899ae' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}textarea{resize:vertical;min-height:100px;line-height:1.6}textarea:focus,input:focus,select:focus{outline:2px solid var(--a)}.primary,.primary:hover{background:linear-gradient(110deg,#74ebfc,#94b7ff);color:#071426;border:none;font-size:16px;font-weight:700;padding:13px 21px}.wide{width:100%;margin-top:21px}#output{min-height:273px;margin:20px 0 16px}article{position:relative;overflow:hidden;padding:0;display:flex;flex-direction:column}article div{padding:18px}article p{font-size:15px;margin:8px 0 16px;overflow-wrap:anywhere;white-space:pre-wrap}article canvas{width:100%;height:140px}footer{padding:28px 0 8px;font-size:14px}#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);padding:12px 18px;border-radius:14px;background:#caf7ff;color:#10203a;box-shadow:0 10px 40px #0005;max-width:92%;width:max-content}#toast:empty,[hidden]{display:none!important}.icon{padding:8px 12px;font-size:17px}.tag{font:13px monospace;color:var(--a)}.link{background:none;color:var(--a);border:none;padding:6px}.panel p{margin-top:12px;font-size:14px}#challenge{margin-top:18px;background:#131931aa;border-color:#868cbd88;color:white}
+@media(max-width:900px){.bar{flex-wrap:wrap;padding:14px 0 8px}nav{order:3;width:100%;overflow:auto;gap:4px}nav button{white-space:nowrap}.cols{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){main{padding-top:14px}.brand{font-size:17px}.grid{grid-template-columns:1fr}.panel{padding:16px}.fields{gap:9px}select{font-size:14px;padding-left:9px}#hero{padding:22px 18px 135px}#hero p{font-size:14px;max-width:84%}#challenge{margin-top:12px}h1{font-size:32px}.section{margin-top:20px}nav{flex-wrap:wrap;justify-content:center}nav button{padding:7px 9px;font-size:14px}.bar{gap:8px}.row{gap:8px}.icon{padding:6px 10px}#output{min-height:220px}}
+</style>
+<header><div class=bar><div class=brand><svg width="36" height="38" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#43efff"/><stop offset="1" stop-color="#9572ff"/></linearGradient></defs><path fill="url(#g)" d="M4 4H20A16 16 0 1 1 20 36H4L10 25H19L17 29H20A9 9 0 1 0 20 11H8ZM10 14H20A6 6 0 0 1 26 20H13Z"/></svg>DEVAKA <span>AI</span></div><nav></nav><div class=row><button id=lang></button><button class=icon id=theme></button></div></div></header>
+<main><section id=hero><canvas class=art></canvas><small>EKIN AI STUDIO · CREATIVE HUB</small><h1></h1><p></p><button id=challenge></button></section><div id=page></div><footer class="row spread"><span>© 2026 DEVAKA AI · Dery Lau</span><a href="https://derylau.my.id" target=_blank rel=noopener>Dery Lau AI Studio</a></footer></main><div id=toast role=status></div>
+<script>
+const $=s=>document.querySelector(s),el=id=>document.getElementById(id)
+function art(c,k=0,hero=false){
+let mobile=hero&&innerWidth<=600,w=c.width=hero&&!mobile?2000:920,h=c.height=mobile?850:480,x=c.getContext('2d'),seed=726+k*377,R=()=>((seed=seed*16807%2147483647)/2147483647),pi=Math.PI*2;
+let [sky,haze,hot]=[['#080e30','#5940b8','#43eeff'],['#19103c','#bd416d','#ffcc79'],['#021b32','#116981','#78ffdb'],['#120c30','#823790','#ff93d2']][k%4],a=w*(mobile?.78:hero?.76:.54),b=h*(mobile?.73:.44),r=mobile?148:157,y0=h*(mobile?.84:.74);
+function grad(y,z,...cols){let g=x.createLinearGradient(0,y,0,z);cols.forEach((v,i)=>g.addColorStop(i/(cols.length-1),v));return g}
+function rect(f,l,t,u,v){x.fillStyle=f;x.fillRect(l,t,u,v)}
+rect(grad(0,y0,sky,haze,hot),0,0,w,h)
+for(let i=0;i<2300;i++)rect('#fff'+(2+~~(R()*8)),R()*w,R()*y0,R()*3,1.7)
+function orb(rad,fill){x.beginPath();x.arc(a,b,rad,0,pi);x.fillStyle=fill;x.fill()}
+let g=x.createRadialGradient(a,b,r*.4,a,b,r*2.2);g.addColorStop(0,hot);g.addColorStop(1,hot+'00');orb(2.2*r,g)
+x.shadowColor=hot;x.shadowBlur=24;orb(r+4,'#edffff');x.shadowBlur=0;orb(r,grad(b-r,b+r,sky,haze,hot))
+for(let j=0;j<10;j++){x.beginPath();x.ellipse(a,b+4,r*1.83+j*6,31+j*2,-.29,0,pi);x.strokeStyle=j===0?'#faffff':'#c3faff50';x.lineWidth=j===0?2:1;x.stroke()}
+for(let layer=0;layer<5;layer++){
+let z=0,prev=0;for(let i=0;i<w;i++){z=z*.975+R()*8-4;let d=Math.abs(i-a),t=y0-(1-Math.exp(-d/330))*(150+58*Math.sin(i*.013+layer*2)+35*Math.sin(i*.03+layer))+z+layer*23-28;
+rect([haze,'#433476','#262653','#151836','#090f25'][layer],i,t,1,h);if(prev>t)rect(hot+'44',i,t,1,R()*16);prev=t}}
+rect(grad(y0,h,haze,sky,'#090e20'),0,y0,w,h-y0)
+for(let i=0;i<5200;i++){let y=R(),l=a+(R()-.5)*(R()>.5?w*2:240+y*560);rect((Math.abs(l-a)<100+R()*y*200?hot:'#acbfff')+(R()>.7?'77':'26'),l,y0+y*(h-y0),3+R()*y*56,1+R())}
+if(hero)rect(mobile?grad(0,h,'#10162f','#10162fdd','#10162f00'):(()=>{let f=x.createLinearGradient(0,0,w,0);f.addColorStop(0,'#0f1630');f.addColorStop(.36,'#111736ee');f.addColorStop(.72,'#11173600');return f})(),0,0,w,h)
+}
+art($('canvas'),0,true);window.onresize=()=>art($('canvas'),0,true)
+</script>
+<script>
+function read(k,d){try{return JSON.parse(localStorage.getItem('devaka1'+k))??d}catch{return d}}
+function save(k,v){try{localStorage.setItem('devaka1'+k,JSON.stringify(v));return true}catch{notify(T('Penyimpanan tidak tersedia','Storage unavailable'));return false}}
+let en=read('en',false),light=read('light',false),T=(a,b)=>en?b:a,tab=0,mode=0,idea='',style=0,ratio='9:16',who=0,result='',timer,library=read('saved',[]),custom=read('chars',[]),query=''
+const presets=[['Henna','adult East Asian woman, intense gaze, layered electric cobalt-blue wolf cut, cyan collared top with an asymmetric mustard blazer'],['Ekin Liu','Korean man, side-swept caramel hair, army-green beanie and jacket, cream T-shirt and loose khaki cargo trousers'],['Mang Jajang','Indonesian comic character, black peci, multicolored mullet, round glasses, red clown nose, big belly, batik shirt and checkered sarong'],['Erinia','long white hair, ornate skull makeup, dark army green hooded robe with cream batik and bronze bracers'],['Elisia','Asian woman, wavy platinum bob, brown beanie, chocolate leather biker jacket, dark jeans and matching ankle boots'],['Kona','chubby 3D mascot with a blue pom-pom beanie, curled moustache, gap-toothed grin, yellow and blue T-shirt']]
+const styles=[['Cinematic Realism','35mm lens, motivated side light, deep shadows, natural textures and restrained film grain'],['Golden Fantasy','gilded details, amber rim light, drifting pollen and layers of atmospheric depth'],['Goofy 3D','exaggerated expression, playful foreshortening, tactile materials and soft bounce light'],['Cyberpunk','wet reflections, cyan and magenta neon, low-angle tracking perspective'],['Studio Editorial','85mm portrait lens, broad softbox, realistic skin texture, soft gradient backdrop'],['Neo Ukiyo-e','fine woodcut linework, flat indigo washes, rice paper grain, rhythmic waves'],['Crystal Art','faceted translucent crystal, spectral caustics, sharp silver highlights'],['Surrealism','impossible scale, dreamlike transitions, precise shadows and surreal juxtapositions']]
+const themes=[
+['Gerbang waktu','A time portal','Menemukan gerbang bercahaya di atas laut saat senja','Discovering a luminous gate over the sea at dusk',0,1],
+['Bunga terakhir','The last flower','Menjaga bunga emas terakhir di reruntuhan kota langit','Protecting the last golden flower in the ruins of a sky city',1,1],
+['Kopi terbang','Flying coffee','Mengejar cangkir kopi bersayap di antara meja warkop','Chasing a winged coffee cup between tables at a village café',2,3],
+['Hujan neon','Neon rain','Melangkah keluar dari taksi di gang Hong Kong saat hujan','Stepping from a taxi in a rainy Hong Kong alley',3,2],
+['Sang penjelajah','The explorer','Berpose dengan peta tua di depan latar lavender lembut','Posing with a vintage map against a soft lavender background',4,5],
+['Ombak tinta','Ink tides','Melayari gelombang tinta dengan perahu kertas merah','Sailing through ink waves on a red paper boat',5,6],
+['Ratu kristal','Crystal queen','Menyentuh bayangan di cermin kristal yang retak','Touching a reflection in a fractured crystal mirror',6,4],
+['Dunia terbalik','Inverted world','Menatap kota terbalik yang tumbuh dari awan','Looking up at an inverted city growing from the clouds',7,5]]
+let today=Math.floor((Date.now()+7*3600000)/86400000)%themes.length
+function notify(t){el('toast').textContent=t;clearTimeout(timer);timer=setTimeout(()=>el('toast').textContent='',3000)}
+function btn(label,action,cls=''){let b=document.createElement('button');b.textContent=label;b.onclick=action;b.className=cls;return b}
+function chars(){return presets.concat(custom)}
+function use(i){let u=themes[i];idea=u[en?3:2];style=u[4];who=u[5];result='';tab=0;render();el('page').scrollIntoView({behavior:'smooth'})}
+function go(i){tab=i;query='';render()}
+function option(id,list,val){let s=el(id);list.forEach((t,i)=>s.add(new Option(t,i)));s.value=val}
+function compose(){
+if(!idea.trim()){el('idea').focus();return notify(T('Tulis ide terlebih dahulu','Enter your idea first'))}
+let ch=chars()[who-1],subject=ch?ch.join(' — ')+'. ':'',scene=subject+idea.trim()+'\n'+styles[style].join(' — ')+'. Aspect ratio '+ratio+'.'
+result=mode?'15-second cinematic trailer. '+scene+'\n0–4s · Establish the setting with a slow wide dolly in. Introduce the main subject in silhouette.\n4–10s · Follow the central action in a medium tracking shot. Cut on motion to a key detail.\n10–15s · Reveal the outcome in a close-up, then hold the final frame for one beat. Keep identity, wardrobe and screen direction consistent. Ambient sound builds to a single final accent.':scene+' Balanced composition, clear focal point, believable proportions, coherent light direction. No watermark.'
+el('output').value=result;if(innerWidth<=900)el('preview').scrollIntoView({behavior:'smooth'})
+}
+async function copy(t){if(!t.trim())return notify(T('Susun prompt dulu','Build a prompt first'));try{await navigator.clipboard.writeText(t);notify(T('Prompt disalin','Prompt copied'))}catch{let e=document.createElement('textarea');document.body.append(e);e.value=t;e.select();let ok=document.execCommand('copy');e.remove();notify(ok?T('Tersalin','Copied'):T('Pilih teks lalu salin manual','Select and copy manually'))}}
+function builder(){
+el('page').innerHTML='<div class="section row spread"><h2>Prompt Studio</h2><div class=row id=modes></div></div><div class=cols><section class=panel><div class="row spread"><h3>'+T('Ide kreatif','Creative idea')+'</h3><button class=link id=random>⤨ '+T('Acak ide','Shuffle')+'</button></div><textarea id=idea aria-label="Idea" style="margin-top:14px" maxlength=5000 placeholder="'+T('Contoh: Penjelajah menemukan pintu rahasia di balik air terjun…','An explorer finds a hidden door behind a waterfall…')+'"></textarea><label for=who>'+T('Karakter','Character')+'</label><select id=who></select><div class=fields><div><label for=style>'+T('Gaya visual','Visual style')+'</label><select id=style></select></div><div><label for=ratio>'+T('Rasio','Ratio')+'</label><select id=ratio></select></div></div><button class="wide primary" id=make>'+T('Susun prompt','Build prompt')+'</button></section><section id=preview class=panel><div class="row spread"><h3>'+T('Hasil prompt','Your prompt')+'</h3><span class=tag>'+T('Tanpa API','No API')+'</span></div><textarea id=output aria-label="Prompt" placeholder="'+T('Prompt akan tampil di sini. Kamu bisa mengeditnya sebelum menyalin.','Your editable prompt will appear here.')+'"></textarea><div class=row id=actions></div><p>'+T('Salin prompt lalu tempel di Dery Lau AI Studio untuk membuat gambar.','Copy and paste the prompt into Dery Lau AI Studio to make images.')+'</p></section></div>'
+;[T('Gambar','Image'),'Trailer 15s'].forEach((v,i)=>el('modes').append(btn(v,()=>{mode=i;result='';builder()},mode===i?'on':'')))
+option('who',[T('Bebas • sesuai ide','Custom • use my idea'),...chars().map(a=>a[0])],who);option('style',styles.map(a=>a[0]),style)
+let ratios=['9:16','3:4','1:1','4:5','16:9','3:2'];option('ratio',ratios,ratios.indexOf(ratio))
+el('idea').value=idea;el('output').value=result
+function dirty(){result='';el('output').value=''}
+el('idea').oninput=e=>{idea=e.target.value;dirty()};el('output').oninput=e=>result=e.target.value
+el('who').onchange=e=>{who=+e.target.value;dirty()};el('style').onchange=e=>{style=+e.target.value;dirty()};el('ratio').onchange=e=>{ratio=ratios[e.target.value];dirty()}
+el('make').onclick=compose;el('random').onclick=()=>use(~~(Math.random()*themes.length))
+el('actions').append(btn(T('Salin','Copy'),()=>copy(result),'primary'),btn(T('Simpan','Save'),()=>{if(!result.trim())return notify(T('Susun prompt dulu','Build a prompt first'));let l=[result,...library.filter(t=>t!==result)];if(save('saved',l)){library=l;notify(T('Disimpan di perangkat ini','Saved on this device'))}}))
+let a=$('footer a').cloneNode(true);a.textContent=T('Buka Studio','Open Studio');el('actions').append(a)
+}
+function card(name,desc,actions,k){
+let a=document.createElement('article'),d=document.createElement('div'),h=document.createElement('h3'),p=document.createElement('p');h.textContent=name;p.textContent=desc
+if(k!=null){let c=document.createElement('canvas');art(c,k);a.append(c)}
+d.append(h,p,...actions);a.append(d);el('cards').append(a)}
+function render(){
+document.documentElement.lang=en?'en':'id';document.body.classList.toggle('light',light);el('theme').textContent=light?'☾':'☼';el('theme').title=T('Ganti tema','Switch theme')
+el('lang').textContent=en?'ID':'EN';$('nav').replaceChildren()
+let tabs=[T('Studio','Studio'),T('Inspirasi','Explore'),T('Karakter','Characters'),T('Tersimpan','Saved'),T('Editor foto','Photo editor')]
+tabs.forEach((n,i)=>$('nav').append(btn(n,()=>go(i),i===tab?'on':'')))
+el('hero').hidden=tab!==0;$('h1').innerHTML=T('Dari ide jadi <b>visual.</b>','Ideas into <b>visuals.</b>');$('#hero p').textContent=T('Racik prompt gambar dan trailer dengan karakter favoritmu.','Craft image and trailer prompts with your favorite characters.')
+el('challenge').textContent=T('Tantangan hari ini · ','Daily challenge · ')+themes[today][+en];el('challenge').onclick=()=>use(today)
+if(!tab)return builder()
+el('page').innerHTML='<div class="section row spread"><h2>'+tabs[tab]+'</h2><span class=muted>'+[0,T('Pilih contoh untuk disunting','Choose a scene to edit'),T('Profil teks untuk prompt','Text profiles for prompts'),T('Di browser ini','In this browser'),T('Diproses di perangkat ini','Processed on this device')][tab]+'</span></div><section id=extra></section><div id=cards class=grid></div>'
+if(tab===1)themes.forEach((a,i)=>card(a[+en],a[2+Number(en)],[btn(styles[i][0],()=>use(i))],i))
+if(tab===2){
+el('extra').innerHTML='<div class="panel section"><input maxlength=60 id=name placeholder="'+T('Nama karakter','Name')+'"><textarea maxlength=1500 id=bio style="margin:12px 0" placeholder="'+T('Ciri wajah, rambut, busana dan kepribadian…','Face, hair, outfit and personality…')+'"></textarea></div>'
+$('#extra div').append(btn(T('Tambah di perangkat ini','Add on this device'),()=>{let a=el('name').value.trim(),b=el('bio').value.trim();if(!a||!b)return notify(T('Isi nama dan ciri karakter','Enter a name and description'));let l=custom.concat([[a,b]]);if(save('chars',l)){custom=l;render()}},'primary'))
+chars().forEach(([n,b],i)=>{let actions=[btn(T('Pakai','Use'),()=>{who=i+1;result='';go(0)})];if(i>=presets.length)actions.push(btn(T('Hapus','Delete'),()=>{let l=custom.filter((_,j)=>j!==i-presets.length);if(save('chars',l)){custom=l;who=0;result='';render()}},'link'));card(n,b,actions)})}
+if(tab===3){if(!library.length)el('extra').append(btn(T('Belum ada prompt. Buka Studio','No prompts yet. Open Studio'),()=>go(0)))
+library.forEach((t,i)=>card(t.startsWith('15-second')?'Trailer 15s':T('Gambar','Image'),t,[btn(T('Salin','Copy'),()=>copy(t)),btn(T('Hapus','Delete'),()=>{let l=library.filter((_,j)=>i!==j);if(save('saved',l)){library=l;render()}},'link')]))}
+if(tab===4)photo()
+}
+function photo(){
+el('extra').innerHTML='<div class="panel cols"><div><input id=file type=file accept="image/png,image/jpeg,image/webp"><div id=sliders></div></div><canvas id=pic style="width:100%;border-radius:14px" hidden></canvas></div>'
+let c=el('pic'),x=c.getContext('2d'),im,filters=['brightness','contrast','saturate']
+function draw(){if(!im)return;x.clearRect(0,0,c.width,c.height);x.filter=filters.map(f=>f+'('+el(f).value+'%)').join(' ');x.drawImage(im,0,0,c.width,c.height)}
+filters.forEach((f,i)=>{let l=document.createElement('label'),r=document.createElement('input');r.id=f;l.htmlFor=f;l.textContent=[T('Kecerahan','Brightness'),T('Kontras','Contrast'),T('Saturasi','Saturation')][i];r.type='range';r.min=0;r.max=200;r.value=100;r.oninput=draw;el('sliders').append(l,r)})
+let dl=btn(T('Unduh PNG','Download PNG'),()=>{if(im)c.toBlob(b=>{if(!b)return;let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='DEVAKA.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)})},'primary wide');dl.disabled=true;el('sliders').append(dl)
+el('file').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{im=await createImageBitmap(f);let s=Math.min(1,4096/Math.max(im.width,im.height));c.width=Math.max(1,Math.round(im.width*s));c.height=Math.max(1,Math.round(im.height*s));c.hidden=false;dl.disabled=false;draw();dl.textContent=T('Unduh PNG','Download PNG')+' · '+c.width+' × '+c.height}catch{notify(T('Foto gagal dibuka','Cannot open image'))}}}
+el('lang').onclick=()=>{en=!en;save('en',en);render()};el('theme').onclick=()=>{light=!light;save('light',light);document.body.classList.toggle('light',light);el('theme').textContent=light?'☾':'☼'};render()
+</script></html>
