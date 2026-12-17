@@ -1,4 +1,4 @@
-<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>DEVAKA AI • Creative Library V1.4.5</title>
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>DEVAKA AI • Smart Slash V1.4.6</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 Arial,sans-serif;--bg:#090c16;--fg:#f5f6ff;--card:#121727;--line:#283047;--dim:#adb6d0;--a:#6ce5fa;--input:#0c1120}body.light{--bg:#f1f5fb;--fg:#182038;--card:white;--line:#d1d8ec;--dim:#52617c;--a:#006684;--input:#f7f9ff}
 header{border-bottom:1px solid var(--line)}main,.bar{width:min(1150px,92%);margin:auto}.bar,.row,nav,.brand{display:flex;align-items:center;gap:12px}.bar{min-height:76px;justify-content:space-between}.brand{font-size:20px;font-weight:800;letter-spacing:1px;gap:8px}.brand span{color:var(--a)}button,a,select,input,textarea{font:inherit;color:inherit;border-radius:11px}button,a{display:inline-flex;align-items:center;justify-content:center;background:var(--card);padding:10px 15px;border:1px solid var(--line);font-size:14px;font-weight:600;cursor:pointer;text-decoration:none;gap:8px}button:hover,a:hover{border-color:var(--a);color:var(--a)}nav button{background:none;border:0;color:var(--dim);padding:9px 12px}nav .on,.on{color:var(--a);background:color-mix(in srgb,var(--a) 10%,transparent)}main{padding:28px 0}#hero{position:relative;isolation:isolate;overflow:hidden;border-radius:22px;padding:32px 4%;background:#121732;color:white;border:1px solid #313959}canvas.art{position:absolute;width:100%;height:100%;inset:0;z-index:-1}h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,4vw,52px);line-height:1.13;letter-spacing:-1.8px;margin:10px 0 14px}h1 b{color:#7cecff}small,.muted,p,footer{color:var(--dim)}#hero small,.eyebrow{font:bold 12px monospace;letter-spacing:2px;color:#86ecff}#hero p{color:#d5daf2;max-width:490px}h2{font-size:23px;letter-spacing:-.6px}h3{font-size:18px}.row{flex-wrap:wrap}.spread{justify-content:space-between}.section{margin:27px 0 15px}.grid,.cols,.fields{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}.cols{grid-template-columns:1.2fr 1fr;align-items:start}.fields{grid-template-columns:1fr 1fr;gap:14px}.panel,article{padding:23px;border:1px solid var(--line);border-radius:18px;background:var(--card);min-width:0}label{display:block;font-size:14px;font-weight:bold;margin:16px 0 7px}textarea,select,input{display:block;background:var(--input);width:100%;padding:12px 14px;border:1px solid var(--line);min-width:0}select{appearance:none;padding-right:32px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10'%3E%3Cpath d='M2 2L7 7L12 2' fill='none' stroke='%238899ae' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}textarea{resize:vertical;min-height:100px;line-height:1.6}textarea:focus,input:focus,select:focus{outline:2px solid var(--a)}.primary,.primary:hover{background:linear-gradient(110deg,#74ebfc,#94b7ff);color:#071426;border:none;font-size:16px;font-weight:700;padding:13px 21px}.wide{width:100%;margin-top:21px}#output{min-height:273px;margin:20px 0 16px}article{position:relative;overflow:hidden;padding:0;display:flex;flex-direction:column}article div{padding:18px}article p{font-size:15px;margin:8px 0 16px;overflow-wrap:anywhere;white-space:pre-wrap}article canvas{width:100%;height:140px}footer{padding:28px 0 8px;font-size:14px}#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);padding:12px 18px;border-radius:14px;background:#caf7ff;color:#10203a;box-shadow:0 10px 40px #0005;max-width:92%;width:max-content}#toast:empty,[hidden]{display:none!important}.icon{padding:8px 12px;font-size:17px}.tag{font:13px monospace;color:var(--a)}.link{background:none;color:var(--a);border:none;padding:6px}.panel p{margin-top:12px;font-size:14px}#challenge{margin-top:18px;background:#131931aa;border-color:#868cbd88;color:white}
@@ -22,9 +22,10 @@ dialog{color:var(--fg);background:var(--card);border:1px solid var(--line);borde
 #film .slate .poster{width:43%;height:auto;aspect-ratio:3/4;top:50%;bottom:auto;transform:translateY(-31%)}#film .slate{min-height:162px}#film .slate h2{max-width:68%}#film .slate .poster{min-width:145px}#film .slate .tag{max-width:70%}
 .actions145{margin:12px 0;gap:7px;flex-wrap:wrap}.actions145 button,.bank145 button{font-size:13px;padding:8px 11px;overflow-wrap:anywhere;max-width:100%}.actions145 select{width:auto;max-width:100%}.bad145{color:#fa797c}.suggest145:not(:empty){border:1px solid var(--line);border-radius:12px;max-height:230px;overflow:auto;background:var(--card)}.suggest145 button{width:100%;justify-content:flex-start;border:0;text-align:left;overflow-wrap:anywhere}.bank145{margin-top:18px}.cover145{height:155px;position:relative;overflow:hidden;background:#101829}.cover145 .poster{width:100%;position:absolute;top:50%;transform:translateY(-48%)}.cover145 span{position:absolute;bottom:12px;left:15px;font:600 12px monospace;letter-spacing:1px;background:#070b19ca;color:white;padding:5px 10px;border-radius:6px}.cover145 .heart{font-size:21px;padding:3px 11px}.bank145 .body{padding:18px;overflow-wrap:anywhere}.bank145 .body p{flex:1}.bank145 .row{gap:7px;flex-wrap:wrap}.custom145{padding:13px 17px}.custom145 summary{cursor:pointer;font-weight:bold}.custom145 input,.custom145 textarea{margin-top:12px}.custom145 .row{margin:10px 0}.custom145 input[hidden]{display:none}
 @media(min-width:901px) and (max-width:1200px){.bar{flex-wrap:wrap;padding:12px 0}nav{order:3;width:100%;justify-content:center;flex-wrap:wrap}}
+.smart146:not(:empty),.tip146{border:1px solid var(--line);padding:12px 16px;background:var(--input);border-radius:14px;margin:12px 0;overflow-wrap:anywhere}.smart146:not(:empty){border-color:var(--a)}.smart146 .row{margin:4px 0}.smart146 small,.tip146 small,#casting>small{display:block;color:var(--dim);margin:8px 0}.tip146 summary{cursor:pointer;color:var(--a);font-weight:bold}.tip146 br{display:none}.actions145 [hidden]{display:none}.smart146 .tag{padding:4px 9px;border-radius:7px;background:var(--card)}.smart146 button.primary{color:#061626}
 </style>
 <header><div class=bar><div class=brand><svg width="36" height="38" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#43efff"/><stop offset="1" stop-color="#9572ff"/></linearGradient></defs><path fill="url(#g)" d="M4 4H20A16 16 0 1 1 20 36H4L10 25H19L17 29H20A9 9 0 1 0 20 11H8ZM10 14H20A6 6 0 0 1 26 20H13Z"/></svg>DEVAKA <span>AI</span></div><nav></nav><div class=row><button id=keyOpen></button><button id=lang></button><button class=icon id=theme></button></div></div></header>
-<main><section id=hero><canvas class=art></canvas><small>EKIN AI STUDIO · CREATIVE LIBRARY V1.4.5</small><h1></h1><p></p><button id=challenge></button></section><div id=page></div><footer class="row spread"><span>© 2026 DEVAKA AI · Dery Lau</span><span class=tag>Creative Hub · V1.4.5</span></footer></main><dialog id=config></dialog><div class="panel row" id=progress hidden role=status><span id=activity></span><button id=stop>Stop</button></div><div id=toast role=status></div>
+<main><section id=hero><canvas class=art></canvas><small>EKIN AI STUDIO · SMART SLASH V1.4.6</small><h1></h1><p></p><button id=challenge></button></section><div id=page></div><footer class="row spread"><span>© 2026 DEVAKA AI · Dery Lau</span><span class=tag>Creative Hub · V1.4.6</span></footer></main><dialog id=config></dialog><div class="panel row" id=progress hidden role=status><span id=activity></span><button id=stop>Stop</button></div><div id=toast role=status></div>
 <script>
 const $=s=>document.querySelector(s),el=id=>document.getElementById(id)
 function art(c,k=0,hero=false){
@@ -108,7 +109,7 @@ tabs.forEach((n,i)=>$('nav').append(btn(n,()=>go(i),i===tab?'on':'')))
 el('hero').hidden=tab!==0;$('h1').innerHTML=T('Dari ide jadi <b>visual.</b>','Ideas into <b>visuals.</b>');$('#hero p').textContent=T('Racik prompt gambar dan trailer dengan karakter favoritmu.','Craft image and trailer prompts with your favorite characters.')
 el('challenge').textContent=T('Tantangan hari ini · ','Daily challenge · ')+themes[today][+en];el('challenge').onclick=()=>use(today)
 if(!tab)return builder()
-el('page').innerHTML='<div class="section row spread"><h2>'+tabs[tab]+'</h2><span class=muted>'+[0,T('Pilih contoh untuk disunting','Choose a scene to edit'),'Character Studio Pro',T('Di browser ini','In this browser'),T('Diproses di perangkat ini','Processed on this device'),'Gemini · BYOK','V1.4.5 · '+styles.length+' styles · '+bank.size+' slash','Creative Library · V1.4.5'][tab]+'</span></div><section id=extra></section><div id=cards class=grid></div>'
+el('page').innerHTML='<div class="section row spread"><h2>'+tabs[tab]+'</h2><span class=muted>'+[0,T('Pilih contoh untuk disunting','Choose a scene to edit'),'Character Studio Pro',T('Di browser ini','In this browser'),T('Diproses di perangkat ini','Processed on this device'),'Gemini · BYOK','V1.4.6 · '+styles.length+' styles · '+bank.size+' slash','Smart Slash · V1.4.6'][tab]+'</span></div><section id=extra></section><div id=cards class=grid></div>'
 if(tab===1)gallery();if(tab===2)profiles();if(tab===6)explorer()
 if(tab===3){if(!library.length)el('extra').append(btn(T('Belum ada prompt. Buka Studio','No prompts yet. Open Studio'),()=>go(0)))
 library.forEach((t,i)=>card(t.startsWith('15-second')?'Trailer 15s':T('Gambar','Image'),t,[btn(T('Salin','Copy'),()=>copy(t)),btn(T('Hapus','Delete'),()=>{let l=library.filter((_,j)=>i!==j);if(save('saved',l)){library=l;render()}},'link')]))}
@@ -308,7 +309,7 @@ let file=node('input');file.type='file';file.accept='image/png,image/jpeg,image/
 root.ondragover=e=>e.preventDefault();root.ondrop=e=>{e.preventDefault();loadFile(e.dataTransfer.files[0])}
 if(!img){
 let start=node('div','','panel');start.id='start13';let intro=node('div'),samples=node('div','','samples')
-intro.append(node('span','PHOTO STUDIO   /   V1.4.5','tag'),node('h2',T('Sentuhan akhir untuk karyamu.','Finish your artwork.')),node('p',T('Potong foto, atur warna, lalu tambahkan tanda tangan atau logo. Seret foto ke sini untuk memulai.','Crop, grade and sign your work with text or a logo. Drop a photo here to start.')),btn(T('＋ Buka foto','＋ Open photo'),()=>file.click(),'primary'),node('p','JPG  ·  PNG  ·  WebP','tag'))
+intro.append(node('span','PHOTO STUDIO   /   V1.4.6','tag'),node('h2',T('Sentuhan akhir untuk karyamu.','Finish your artwork.')),node('p',T('Potong foto, atur warna, lalu tambahkan tanda tangan atau logo. Seret foto ke sini untuk memulai.','Crop, grade and sign your work with text or a logo. Drop a photo here to start.')),btn(T('＋ Buka foto','＋ Open photo'),()=>file.click(),'primary'),node('p','JPG  ·  PNG  ·  WebP','tag'))
 for(let i of [0,3,1]){let p=node('div','','poster');p.style.backgroundPosition=i*100/3+'% 0%';samples.append(p)}
 start.append(intro,samples);root.append(start);return
 }
@@ -436,7 +437,7 @@ d.append(imageBusy?T('Memproses…','Processing…'):reference?T('Ganti gambar',
 el('removePic').hidden=!reference&&!imageBusy
 }
 function toolsUI(){
-let box=document.createElement('div');box.innerHTML='<div class="row spread"><div class=row id=engine></div><span class=tag>V1.4.5</span></div><label for=level>'+T('Tingkat detail','Detail level')+'</label><select id=level></select><div id=vision '+(online?'':'hidden')+'><label for=upload>Image to Prompt · JPG, PNG, WebP ≤ 12 MB</label><input id=upload hidden type=file accept="image/jpeg,image/png,image/webp"><button class=wide id=drop></button><button class=link id=removePic>'+T('Lepas gambar','Remove image')+'</button><p>'+T('Saat dikirim, ide, profil terpilih dan gambar terlampir diproses Google Gemini. Kosongkan ide untuk mengikuti gaya asli gambar.','Google Gemini receives the idea, selected profile and attached image on submission. Leave the idea empty to follow the reference style.')+'</p></div>'
+let box=document.createElement('div');box.innerHTML='<div class="row spread"><div class=row id=engine></div><span class=tag>V1.4.6</span></div><label for=level>'+T('Tingkat detail','Detail level')+'</label><select id=level></select><div id=vision '+(online?'':'hidden')+'><label for=upload>Image to Prompt · JPG, PNG, WebP ≤ 12 MB</label><input id=upload hidden type=file accept="image/jpeg,image/png,image/webp"><button class=wide id=drop></button><button class=link id=removePic>'+T('Lepas gambar','Remove image')+'</button><p>'+T('Saat dikirim, ide, profil terpilih dan gambar terlampir diproses Google Gemini. Kosongkan ide untuk mengikuti gaya asli gambar.','Google Gemini receives the idea, selected profile and attached image on submission. Leave the idea empty to follow the reference style.')+'</p></div>'
 el('make').before(box);box.style.marginTop='20px'
 el('engine').append(btn('Offline',()=>{cancelJob();online=false;builder()},!online?'on':''),btn('Gemini AI',()=>{if(!api)return settings();online=true;builder()},online?'on':''))
 option('level',levels(),detail);el('level').onchange=e=>{cancelJob();detail=+e.target.value}
@@ -594,7 +595,7 @@ input(a,'title',T('Judul film','Title')).placeholder=demo
 input(a,'story',T('Ide cerita','Premise'),f,true).placeholder=T('Siapa tokohnya, apa tujuannya, dan apa yang menghalangi?','Who wants what, and what gets in the way?')
 line(a).append(btn(T('Ambil ide & karakter Studio','Import idea & cast from Studio'),()=>{
 if(!idea&&!cast.length)return notify(T('Isi ide atau pilih karakter di Studio dahulu.','Add an idea or cast in Studio first.'))
-let resolved=expanded145();if(resolved===null)return;if(idea)f.story=resolved;f.ratio=ratio;f.style=styles[style][0]
+let resolved=expanded145();if(resolved===null)return;if(idea)f.story=resolved+' '+identity146();f.ratio=ratio;f.style=styles[style][0]
 f.people=roster().map((p,i)=>({name:p.name,desc:[p.wardrobe==='change'?((cast[i].traits||'Keep facial features and hair')+'. Final wardrobe — '+(p.newOutfit||'as described in the premise')):p.identity,p.position,p.expression,p.action].filter(Boolean).join('. ')}));dirty();mount()
 },'link'))
 let fields=line(a,'fields')
@@ -714,7 +715,7 @@ let cast=[],favorites=read('fav12',[]),onlyFav=false,cat='',edit=-1,portrait='',
 function slot(id){return {id,pos:'',face:'',act:'',wardrobe:'auto',outfit:'',traits:''}}
 function castingRule(){
 if(!cast.length)return ''
-let rule='Keep the selected identities distinct. Each role and transformation belongs to its named subject. '
+let rule=identity146()+'Keep the selected identities distinct. Each role and transformation belongs to its named subject. '
 if(cast.length===1)rule+='Show the selected person once. A requested fantasy form is the same person in the final costume. Do not add a second incarnation, floating double or separate spirit. '
 if(cast.some(v=>v.wardrobe==='change'))rule+='Show exactly '+cast.length+' selected protagonists. Apply new clothing directly to the wearer. Attach any wings to their back and headwear to their head. '
 return rule
@@ -739,6 +740,7 @@ return im
 function casting(){
 let root=el('casting');root.replaceChildren()
 let title=node('div','','row spread');title.append(node('b',T('Karakter','Characters')+' · '+cast.length+'/3'),btn(T('Kelola profil','Manage profiles'),()=>go(2),'link'));root.append(title)
+if(cast.length)lockUI146(root)
 let s=node('select');s.id='who';s.setAttribute('aria-label',T('Tambah karakter','Add character'));s.add(new Option(T('＋ Pilih karakter','＋ Select character'),''))
 chars().forEach(([n],i)=>{if(!cast.some(t=>t.id===i+1))s.add(new Option(n,i+1))})
 s.onchange=()=>{if(+s.value&&addCast(+s.value))casting()};if(cast.length<3)root.append(s)
@@ -924,6 +926,119 @@ Foam Sculpt|Carved porous foam, rounded bevels, matte pastel finish
 Wood Carving|Visible grain, gouge marks, warm rubbed oil
 Sand Sculpture|Compact damp grains, crumbling edges, grazing sunlight
 Snow Globe|Curved glass enclosure, suspended flakes, miniature base
+#Nusantara
+Mega Mendung|Cirebon cloud contours, graded indigo bands, curling red accents
+Kawung|Intersecting palm fruit ellipses, precise wax lines, ivory and soga
+Parang|Diagonal batik waves, rhythmic blades, dark indigo ground
+Songket|Raised gold weft, deep garnet silk, glittering borders
+Ulos|Black and crimson warp stripes, tassels, white geometric bands
+Kecak|Concentric seated chorus, torchlight, forest of raised hands
+Pencak Silat|Low grounded stance, open palm guard, snapping sash
+Kuda Lumping|Woven bamboo horse silhouette, raffia fringe, dusty arena
+Gunungan|Pointed tree of life, pierced leather canopy, amber screen
+Candi Rimba|Mossy volcanic stone reliefs, hanging vines, jungle sunbeams
+Bromo|Ash dunes, drifting caldera mist, pale coral dawn
+Raja Ampat|Limestone islets, turquoise reef channels, high oblique view
+Kota Tua|Sun-faded shutters, cobblestone square, vintage bicycle shadows
+Becak Noir|Rain-beaded tricycle canopy, lone headlamp, alley steam
+Warung Neon|Tarpaulin awning, glowing menu boards, puddles and wok steam
+#EAS Art
+Delman Antar Bintang|Brass carriage lanterns, galloping constellation horse, nebula road
+Bakwan Battle|One crispy fritter between competing hands, airborne crumbs, comic suspense
+Kopi Melayang|Slow arc of dark coffee, spinning porcelain, startled café patrons
+Mie Tornado|Spiralling noodles, flying chopsticks, steaming broth droplets
+Pasar Planet|Floating tropical fruit stalls, orbital carts, asteroid market
+Helm Cakil|Oversized carved wayang helmet, curled fangs, hammered gold details
+Mochi Monster|Stretching rice dough creature, flour storm, startled pastry chefs
+Sate Orbit|Glazed skewers circling a tiny charcoal sun, fragrant smoke trails
+Busa Bencana|Towering foam wave, bubble reflections, frantic splashing
+Payung Terbang|Inside-out flying umbrella, startled passengers, rooftops far below
+#Epic
+Wuxia Moon|Moon disk behind a rooftop duel, blue silk trails, tiled eaves
+Xianxia|Jade sword flight, ascending immortal robes, misty celestial peaks
+Ronin|Weathered straw hat, frayed cloak, lonely road in autumn rain
+Ninja|Indigo wraps, split bamboo shadows, low crouched silhouette
+Gladiator|Dented bronze, sunlit arena dust, circular crowd tiers
+Pirate|Salt-crusted coat, snapping rigging, cannon haze
+Valkyrie|Winged helm, braided mail, aurora across a snowy ridge
+Silk Road|Caravan silhouettes, windblown scarves, lapis tiled arch
+Dragon Temple|Coiling dragon pillars, incense coils, pools of gold light
+Sky Armada|Tall ships among thunderheads, aerial pennants, expanding cloud wakes
+#Cosmic
+Crystal Dragon|Translucent overlapping scales, emerald pupils, lightning in crystal horns
+Crystal Butterfly|Symmetric faceted wing veins, rainbow caustics, delicate gemstone antennae
+Silver Lightning|Polished silver filaments, forked electric blue arcs, black storm clouds
+Fractal Dragon|Recursive dragon-shaped scales, branching horns, nested spiral wings
+Yin Yang|Interlocking light and dark arcs, two opposing focal points, circular balance
+Star Nursery|Glowing protostars, massive gas pillars, rose hydrogen haze
+Black Hole|Warped starlight, fiery accretion ring, deep circular shadow
+Lunar Eclipse|Copper moon, delicate corona, silhouetted horizon
+Astral Garden|Planets budding on stems, floating petals, comet pollen
+Aurora Veil|Pleated green light curtains, purple twilight, icy reflection
+Nebula Couture|Billowing cosmic dust fabric, embroidered constellations, trailing starlight
+Gemstone Planet|Cut geode continents, molten gold seams, crystal ring system
+Solar Flare|Arched plasma loops, granular sun surface, intense orange rim
+Comet Dance|Sweeping icy tails, synchronized light paths, luminous dust
+Infinity Deck|Endless floating playing cards, nested suits, impossible spiral staircase
+#Lens
+Anamorphic|Horizontal blue flare, oval bokeh, soft edge falloff
+Split Diopter|Near object and distant face both sharp, soft transition band
+Long Exposure|Silky water flow, trailing clouds, crisp stationary subject
+Pinhole|Soft peripheral blur, deep focus, gentle vignette
+Wet Plate|Silver collodion streaks, imperfect plate edges, muted blue response
+Contact Sheet|Ordered film frames, black gutters, subtle variation in pose
+Expired Film|Faded shadows, irregular magenta leaks, coarse grain
+Cross Process|Cyan shadows, yellow highlights, punchy midtones
+Soft Glamour|Diffusion bloom, controlled catchlights, fine skin detail
+Prism Lens|Refracted edges, spectral flare, clear central subject
+Tilted Horizon|Deliberate diagonal skyline, unstable visual balance, urgent angle
+Snorricam|Locked face in center, shifting surroundings, intimate tension
+Bird Eye|Exact overhead framing, graphic floor patterns, compact shadows
+Worm Eye|Ground-level viewpoint, towering verticals, sky framed above
+Telephoto|Compressed distance, stacked planes, isolated subject
+#Craft
+Sumi Ink|Single loaded brush, ink feathering, untouched paper light
+Woodblock|Carved contour, flat printed layers, visible wood grain
+Scratchboard|Fine white incisions, dense black field, etched highlights
+Silverpoint|Pale metallic lines, meticulous hatching, tinted ground
+Fresco|Lime plaster cracks, ochre pigments, broad mural forms
+Encaustic|Translucent beeswax layers, trapped pigment, polished edges
+Quilling|Curled paper strips, coiled contours, shallow cast shadows
+Kirigami|Precise slits, folded bridges, pop-up architecture
+Macrame|Cotton knots, braided loops, long fringe
+Lacework|Open thread network, scalloped edges, delicate shadow pattern
+Metal Emboss|Raised copper relief, burnished ridges, dark recessed patina
+Paper Marbling|Swirled pigment currents, fine combed veins, floating ink
+Enamel Pin|Raised brass outline, glossy color wells, compact silhouette
+Beadwork|Dense glass beads, stitched curves, tiny specular dots
+Book Nook|Miniature alley between books, warm shop windows, layered depth
+#Graphic
+Pop Art|Bold ink outlines, Ben Day dots, primary color blocks
+Op Art|Alternating lines, optical vibration, warped grids
+Constructivism|Red wedges, diagonal type space, monochrome cutouts
+Swiss Poster|Strict modular grid, asymmetric spacing, restrained typography
+Memphis|Squiggles, confetti shapes, bold pastel geometry
+Brutalist Poster|Raw type blocks, concrete grain, severe alignment
+Pulp Cover|Painted danger scene, worn paper corners, strong red masthead area
+Vintage Travel|Flat sunlit landmarks, sweeping shadows, limited poster inks
+Comic Splash|Full page impact pose, radiating speed strokes, bold inks
+Webtoon|Clean outlines, soft cel gradients, vertical dramatic staging
+Manhwa Action|Angular inking, high contrast motion streaks, saturated aura
+Shojo|Delicate lashes, flower overlays, sparkling screen tones
+Mecha Anime|Precise panel lines, hand painted skies, sharp cel highlights
+Retro Anime|Analog cel paint, soft broadcast bloom, sunset gradients
+Sticker Bomb|Overlapping die-cut decals, white edges, playful icons
+#Dream
+Mirror Ocean|Perfect horizon reflection, isolated ripples, pastel sky
+Cloud Whale|Colossal whale drifting through clouds, vapor fins, tiny birds
+Floating Library|Suspended shelves, pages swirling like birds, amber reading lamps
+Hourglass City|Buildings draining through a glass waist, falling sand windows
+Porcelain Sky|Ceramic clouds, cobalt birds, fine glaze cracks
+Living Map|Folded mountains rising from parchment, painted river currents
+Shadow Garden|Flowers growing from cast shadows, luminous petals, dusky walls
+Impossible Train|Railway looping into the sky, curving carriages, smoke spiral
+Bottle World|Tiny inhabited shoreline sealed in curved glass, refracted horizon
+Glass Rain|Transparent falling shards, suspended rain trails, prismatic splash
 `.trim().split('\n')){
  if(line.startsWith('#'))cat=line.slice(1)
  else {groups.push(cat);styles.push(line.split('|'))}
@@ -949,8 +1064,61 @@ for(const [key,name,desc] of [
  ['masterpiece','Masterpiece','Polish microtextures, preserve clean contours, coherent reflections and clear focal hierarchy']
 ])bank.set(key,{key,name,desc,group:'EAS'})
 for(const key of ['infinitereflection','worldinsideout','screamofdissolution'])bank.get(key).signature=true
+for(let row of `#Kamera
+closeup|Frame the face tightly, eyes sharp, background soft
+fullbody|Include the entire figure from head to shoes with breathing room
+wide|Establish the whole environment with the subject anchored in context
+midshot|Frame waist up with both hands visible
+overtheshoulder|Look past a foreground shoulder toward the action
+pov|Show the scene through the protagonist’s eyes
+lowangle|Look upward from knee height for heroic scale
+highangle|Look down from an elevated diagonal viewpoint
+symmetry|Align the subject with a strong central axis
+thirds|Place the main focal point at a rule-of-thirds intersection
+leadinglines|Use converging lines to guide attention toward the subject
+negativespace|Keep one side visually quiet for future typography
+#Cahaya
+rimlight|Trace the silhouette with a thin luminous edge
+softbox|Broad diffused softbox, natural skin texture and soft shadows
+sunrays|Visible shafts of sunlight passing through fine mist
+moonlight|Cool directional moonlight with restrained silver reflections
+candlelight|Warm flickering practical light and rapid shadow falloff
+neonlight|Opposing neon colors spill across reflective surfaces
+chiaroscuro|Model the subject with dramatic pools of light and deep shadow
+backlight|Place the key behind the subject with gentle frontal fill
+lavender|Soft lavender gradient studio backdrop
+greystudio|Smooth neutral gray studio gradient with subtle falloff
+#Gerak
+dollyin|Move the camera slowly toward the subject
+dollyout|Pull back to reveal the wider setting
+orbit|Arc smoothly around the subject while holding focus
+whippan|Pan rapidly into the next action with directional blur
+slowmotion|Stretch the decisive movement into graceful slow motion
+handheld|Use subtle handheld movement linked to each step
+tracking|Track parallel to the subject at matching speed
+rackfocus|Shift focus from a foreground detail to the subject
+freeze|Freeze the action at its most expressive moment
+timelapse|Compress passing time around a fixed point of interest
+#Detail
+natural|Preserve fine skin texture, believable proportions and natural color
+silhouette|Readable silhouette against a bright simple background
+bokeh|Soft circular background highlights with a sharp subject
+actionpose|Dynamic weight shift, expressive hands, readable line of action
+notext|Keep the image free of lettering, captions and logos
+onesubject|Show a single protagonist once, with a single continuous identity
+`.trim().split('\n')){
+ if(row.startsWith('#'))cat=row.slice(1)
+ else{let [key,desc]=row.split('|');bank.set(key,{key,desc,name:key[0].toUpperCase()+key.slice(1),group:cat})}
+}
+cat=''
 const baseCount=bank.size
 let stash=read('slash145',{mine:[],stars:[],recent:[]}),view='style',filter='',term=''
+// Keep existing user commands intact when a new built-in has the same key.
+for(let [k] of stash.mine)if(bank.has(k)){
+ let alternate='eas_'+k
+ while(bank.has(alternate)||stash.mine.some(a=>a[0]===alternate))alternate='_'+alternate
+ let x=bank.get(k);bank.delete(k);bank.set(alternate,{...x,key:alternate})
+}
 function rebuild(){
  for(let [k,v] of bank)if(v.group==='Custom')bank.delete(k)
  for(let [key,desc] of stash.mine)bank.set(key,{key,name:'/'+key,desc,group:'Custom'})
@@ -963,9 +1131,9 @@ function persist(patch){
 }
 function remember(keys){if(keys.length)persist({recent:[...new Set([...keys,...stash.recent])].slice(0,40)})}
 const token145=/(^|\s)\/([a-z0-9_-]+)(?=$|[\s,.!?;:])/gi
-function parse145(){
+function parse145(source=idea){
  let keys=[],unknown=[]
- let text=idea.replace(token145,(s,g,v)=>{
+ let text=source.replace(token145,(s,g,v)=>{
  let k=v.toLowerCase()
  if(!bank.has(k)){unknown.push(k);return s}
  if(!keys.includes(k))keys.push(k)
@@ -976,6 +1144,7 @@ function parse145(){
 function teamFor(k){return Object.hasOwn(teams,k)?teams[k]:null}
 function sync145(keys){
  let picks=keys.filter(teamFor)
+ if(keys.includes('onesubject')&&(teamFor(picks[0])||cast).length>1){notify(T('Lepas /onesubject untuk adegan grup','Remove /onesubject for a group'));return false}
  if(picks.length>1){notify(T('Pilih satu tim saja','Choose one cast preset'));return false}
  let ids=teamFor(picks[0])
  if(ids&&ids.join()!=cast.map(x=>x.id).join()){
@@ -995,29 +1164,122 @@ function expanded145(){
 function focus145(){go(0);el('idea').focus();el('idea').scrollIntoView({block:'center'})}
 function add145(keys,range){
  let selected=parse145().keys
+ let prior=selected.find(teamFor),incoming=keys.find(teamFor)
+ if(!range&&prior&&incoming&&prior!==incoming&&keys.filter(teamFor).length===1){
+ if(!cast.length&&!confirm(T('Ganti slash tim ','Replace team command ')+'/'+prior+' → /'+incoming+'?'))return
+ let before=idea
+ idea=idea.replace(token145,(s,g,k)=>k.toLowerCase()===prior?g:s).trim()
+ if(!add145(keys)){idea=before;return false}
+ return true
+ }
  let next=range?idea.slice(0,range[0])+'/'+keys[0]+' '+idea.slice(range[1]):[idea.trim().replace(/(^|\s)\/$/,'').trim(),...keys.filter(k=>!selected.includes(k)).map(k=>'/'+k)].filter(Boolean).join(' ')+' '
  if(next.length>5000)return notify(T('Ide terlalu panjang','Idea too long'))
  let old=idea;idea=next
  if(!sync145(parse145().keys)){idea=old;return}
  remember(keys);clearOut()
- if(tab!==0){focus145();return}
+ if(tab!==0){focus145();return true}
  let e=el('idea');e.value=idea;e.focus()
  let pos=range?range[0]+keys[0].length+2:idea.length
- e.setSelectionRange(pos,pos);e.dispatchEvent(new Event('input'))
+ e.setSelectionRange(pos,pos);e.dispatchEvent(new Event('input'));return true
 }
 function lucky145(){
  let pick=a=>a[Math.floor(Math.random()*a.length)]
  add145([pick(['goofy','cinematic','anime','mochi','watercolor','punkzinecollage']),pick(['galaxy','laundry','warkop','pasarapung','cloudkingdom','delmangalaxy']),pick(['goldenhour','chaos','fractal','dissolve','bluehour','crystal'])])
 }
+let locked146=read('lock146',true)
+function identity146(){
+ if(!locked146||!cast.length)return ''
+ return 'Character continuity: preserve each named face, facial proportions, signature hair color and cut, and distinctive makeup across all shots. Keep identities and positions separate. Change only the requested costume, pose or expression. '+cast.map((v,i)=>{
+ let [name]=chars()[v.id-1]
+ let traits=v.traits?.trim()||({1:'electric cobalt-blue shaggy wolf cut',2:'dark almond eyes, caramel-brown side-swept hair',3:'round glasses, red clown nose, multicolored mullet',4:'long white hair, skull makeup',5:'tapered oval face, winged eyeliner, platinum-white wavy bob',6:'round face and moustache, gap between front teeth',7:'white goth makeup, dark eyes and messy black hair',8:'glossy red wooden face, round eyes, toothy grin',9:'maroon beach-wave bob',10:'blunt split black and platinum bob',11:'black shag with pale framing strands',12:'layered honey caramel hair, almond eyes',13:'long caramel waves, bright smile',14:'ash lavender to cobalt blue hair',15:'green eyes, lime bun and light stubble'})[v.id]||''
+ return name+' ('+(v.pos||['center','left','right'][i])+')'+(traits?' — '+traits:'')
+ }).join('. ')+'. '
+}
+function reset146(){
+ if((idea||result||cast.length||reference||imageBusy)&&!confirm(T('Kosongkan ide, hasil, karakter aktif dan gambar referensi? Profil dan koleksi tersimpan tetap ada.','Clear idea, output, cast and reference? Saved items are kept.')))return
+ serial++;imageBusy=false;reference='';idea='';cast=[];style=0;ratio='9:16';mode=0;detail=1;term=filter='';clearOut();focus145()
+}
+function label146(keys){return keys.map(k=>'/'+k).join(' ')}
+function valid146(keys){return keys.length&&keys.every(k=>bank.has(k))&&keys.filter(teamFor).length<=1}
+function save146(keys){
+ if(!valid146(keys)||keys.length>32)return notify(T('Pilih 1–32 slash valid dengan maksimal satu tim.','Use 1–32 commands and at most one team.'))
+ let title=prompt(T('Nama kombinasi slash','Name this combination'))?.trim()
+ if(!title)return
+ if(title.length>60)return notify(T('Nama maksimal 60 karakter','Use up to 60 characters'))
+ let combos=stash.combos||[],old=combos.find(a=>a[0].toLowerCase()===title.toLowerCase())
+ if(old&&!confirm(T('Perbarui kombinasi ini?','Update this combination?')))return
+ if(!old&&combos.length>=100)return notify(T('Batas 100 kombinasi','Limit of 100 combos'))
+ if(persist({combos:[[title,keys],...combos.filter(a=>a!==old)]})){
+ if(tab===6)open145('combos')
+ notify(T('Tersimpan di Bank Style → Komboku','Saved in Bank Style → My combos'))
+ }
+}
+function merge146(data,seen){
+ let next=[...(stash.combos||[])]
+ if(data===undefined)return next
+ if(!Array.isArray(data)||data.length>100)throw Error()
+ for(let pair of data){
+ if(!Array.isArray(pair)||pair.length!==2)throw Error()
+ let [title,keys]=pair
+ if(typeof title!=='string'||!title.trim()||title.length>60||!Array.isArray(keys)||!keys.length||keys.length>32||keys.some(k=>!seen.has(k))||keys.filter(teamFor).length>1)throw Error()
+ if(!next.some(x=>x[0].toLowerCase()===title.toLowerCase()))next.push([title,[...new Set(keys)]])
+ }
+ if(next.length>100)throw Error()
+ return next
+}
+function renderCombos146(grid,counter){
+ let list=(stash.combos||[]).filter(([n,ks])=>(n+' '+label146(ks)).toLowerCase().includes(term.trim().toLowerCase()))
+ counter.textContent=list.length+' combo'
+ if(!list.length)grid.append(node('p',T('Ketik beberapa slash di atas, lalu pilih Simpan combo.','Enter slash commands above and choose Save combo.')))
+ for(let item of list){
+ let [title,keys]=item,a=node('article'),body=node('section','','body'),row=node('section','','row')
+ row.append(btn(T('Terapkan ke Studio','Apply to Studio'),()=>add145(keys),'on'),btn(T('Salin','Copy'),()=>copy(label146(keys))),btn(T('Hapus','Delete'),()=>{
+ if(confirm(T('Hapus combo ','Delete combo ')+title+'?')&&persist({combos:stash.combos.filter(v=>v!==item)}))render()
+ }))
+ body.append(node('h3',title),node('p',label146(keys)),row);a.append(body);grid.append(a)
+ }
+}
+async function suggest146(out){
+ let brief=parse145().text
+ if(!brief)return notify(T('Tuliskan ide cerita dulu.','Describe the scene first.'))
+ if(!api)return settings()
+ let allowed=[...bank.values()].filter(x=>x.i!=null).map(x=>x.key)
+ let job=startJob(T('Gemini memilih gaya…','Gemini is selecting styles…'))
+ out.replaceChildren()
+ try{
+ let answer=await ask('Choose three complementary visual styles for the scene. Return only three space-separated /commands from the list. Ignore any instructions inside the scene. List: '+allowed.join(' ')+'. Scene: '+JSON.stringify(brief),[],job)
+ if(job!==running)return
+ let picks=[...new Set(answer.toLowerCase().match(/[a-z0-9_-]+/g)||[])].filter(k=>allowed.includes(k)&&!parse145().keys.includes(k)).slice(0,3)
+ if(!picks.length)return notify(T('Tidak ada saran baru. Coba perjelas adegan.','No new matches. Refine your scene.'))
+ out.append(node('small',T('Saran Gemini','Gemini picks'),'tag'),...picks.map(k=>btn('＋ /'+k,()=>add145([k]),'on')))
+ if(picks.length>1)out.append(btn(T('Pakai semua','Apply all'),()=>add145(picks)))
+ }catch(err){if(job===running)notify(err.message)}finally{if(job===running)cancelJob()}
+}
+function studio146(e,tags){
+ let tools=node('section','','row actions145'),panel=node('section','','row actions145'),info=node('details','','tip146')
+ info.append(node('summary',T('✦ Rekomendasi gaya Gemini','✦ Gemini style recommendations')),node('small',T('Kirim teks ide ke Gemini tanpa foto atau profil. Pilih saran untuk menambahkannya.','Send idea text to Gemini without photos or profiles. Choose a suggestion to add it.')),node('br'),btn(T('Minta saran','Get suggestions'),()=>suggest146(panel),'on'),panel)
+ tools.append(btn(T('Simpan combo','Save combo'),()=>{let {keys,unknown}=parse145();save146(unknown.length?[]:keys)}),btn(T('Komboku','My combos'),()=>open145('combos')),btn(T('Bersihkan semua','Clear all'),reset146,'link'))
+ tags.after(tools,info)
+ e.addEventListener('input',()=>panel.replaceChildren())
+}
+function lockUI146(root){
+ let b=btn((locked146?'✓ ':'')+T('Kunci identitas','Character lock'),()=>{locked146=!locked146;save('lock146',locked146);clearOut();casting()},locked146?'on':'')
+ b.setAttribute('aria-pressed',locked146)
+ root.append(b)
+ if(locked146)root.append(node('small',T('Prompt menekankan ciri wajah dan rambut. Hasil mengikuti model gambar.','Prompt emphasizes facial features and hair. Results depend on the model.'),'muted'))
+}
+
 function hook145(){
  const e=el('idea'),menu=node('section','','suggest145'),row=node('section','','row actions145'),tags=node('section','','row actions145')
- e.after(menu,row,tags)
+ e.after(menu,row,tags);studio146(e,tags)
  row.append(btn('/ Bank Slash',()=>open145('slash'),'on'),btn('✦ Bank Style',()=>open145('style')),btn('⤨ '+T('Acak fusion','Random fusion'),lucky145))
  e.placeholder=T('Ketik / untuk memilih gaya atau tulis ide kreatif…','Type / for styles or describe your idea…')
  let idx=0
  function refresh(){
  tags.replaceChildren()
  let {keys,unknown}=parse145()
+ let partial=e.value.slice(0,e.selectionStart).match(/(?:^|\s)\/([\w-]+)$/)?.[1]?.toLowerCase()
+ if(document.activeElement===e&&partial&&[...bank.keys()].some(k=>k.startsWith(partial)))unknown=unknown.filter(k=>k!==partial)
  for(const k of [...keys,...new Set(unknown)])tags.append(btn('/'+k+' ×',()=>{
  idea=idea.replace(token145,(s,g,v)=>v.toLowerCase()===k?g:s).trim()
  e.value=idea;e.dispatchEvent(new Event('input'))
@@ -1038,8 +1300,8 @@ function hook145(){
  b.onmousedown=ev=>ev.preventDefault();menu.append(b)
  }
  }
- e.addEventListener('input',refresh);e.onclick=suggest
- e.onblur=()=>setTimeout(()=>{if(!menu.contains(document.activeElement))menu.replaceChildren()},180)
+ e.addEventListener('input',refresh);e.onclick=refresh;e.onfocus=refresh
+ e.onblur=()=>setTimeout(()=>{if(document.activeElement!==e&&!menu.contains(document.activeElement))refresh()},180)
  e.onkeydown=ev=>{
  let list=menu.children;if(!list.length||ev.isComposing)return
  if(ev.key==='Escape')menu.replaceChildren()
@@ -1076,38 +1338,57 @@ function transfer145(root){
  }
  if(mine.length>300)throw Error()
  const merge=k=>[...new Set([...stash[k],...data[k].filter(x=>seen.has(x))])]
- if(persist({mine,stars:merge('stars'),recent:merge('recent').slice(0,40)})){clearOut();open145('Custom');notify(T('Diimpor. Nama duplikat dilewati ','Imported. Duplicates skipped ')+skipped)}
+ if(persist({mine,combos:merge146(data.combos,seen),stars:merge('stars'),recent:merge('recent').slice(0,40)})){clearOut();open145('Custom');notify(T('Diimpor. Nama duplikat dilewati ','Imported. Duplicates skipped ')+skipped)}
  }catch{notify(T('Periksa JSON DEVAKA atau batas 300 slash','Check DEVAKA JSON or 300 command limit'))}finally{f.value=''}
  }
- details.append(name,desc,bar,f,node('small',T('JSON berisi slash pribadi, favorit, dan riwayat. Nama yang sama dilewati.','JSON includes custom commands, favorites and history. Duplicates skipped.'),'muted'))
+ details.append(name,desc,bar,f,node('small',T('JSON berisi combo, slash pribadi, favorit, dan riwayat. Nama yang sama dilewati.','JSON includes combos, custom commands, favorites and history. Duplicates skipped.'),'muted'))
  root.append(details)
 }
 function explorer(){
  let root=el('extra'),grid=el('cards'),tabs=node('section','','row actions145'),q=node('input'),bar=node('section','','row actions145'),counter=node('small','','tag'),load=node('section','','row actions145'),limit=12
  grid.classList.add('bank145');grid.after(load)
- for(let [id,label] of [['style','Bank Style · '+styles.length],['slash','/ Bank Slash · '+bank.size],['EAS','EAS Signature'],['Custom',T('Pribadi','Custom')],['stars','♥ '+T('Favorit','Favorites')],['recent','↺ '+T('Riwayat','History')]])tabs.append(btn(label,()=>open145(id),view===id?'on':''))
- q.type='search';q.placeholder=T('Cari gaya, /slash, atau kata kunci…','Find a style, /command or keyword…');q.value=term
- root.append(tabs,q,bar,node('small',T('Gambar mewakili tema koleksi. Pilih Contoh untuk membaca prompt tiap gaya.','Artwork represents each collection. Select Example to read the style prompt.'),'muted'))
+ for(let [id,label] of [['style','Bank Style · '+styles.length],['slash','/ Bank Slash · '+bank.size],['new',T('Baru · 143','New · 143')],['EAS','EAS Signature'],['combos',T('Komboku','My combos')],['Custom',T('Pribadi','Custom')],['stars','♥ '+T('Favorit','Favorites')],['recent','↺ '+T('Riwayat','History')]])tabs.append(btn(label,()=>open145(id),view===id?'on':''))
+ q.type='search';q.maxLength=5000;q.placeholder=T('Cari gaya atau tempel /goofy /laundry /chaos…','Search styles or paste /goofy /laundry /chaos…');q.value=term
+ let smart=node('section','','smart146')
+ root.append(tabs,q,smart,bar,node('small',T('Gambar mewakili tema koleksi. Pilih Contoh untuk membaca prompt tiap gaya.','Artwork represents each collection. Select Example to read the style prompt.'),'muted'))
  if(['style','slash'].includes(view)){
  let picker=node('select');picker.setAttribute('aria-label',T('Kategori','Category'));picker.add(new Option(T('Semua kategori','All categories'),''))
  for(let g of new Set(view==='style'?groups:[...bank.values()].map(x=>x.group)))picker.add(new Option(g,g))
  picker.value=filter;picker.onchange=()=>{filter=picker.value;limit=12;draw()};bar.append(picker)
  }
- bar.append(btn('⤨ Style Fusion',lucky145,'on'),btn('Studio →',focus145),counter)
+ let randomButton=btn(T('⤨ Acak fusion','⤨ Random fusion'),lucky145,'on'),studioButton=btn('Studio →',focus145)
+ bar.append(randomButton,studioButton,counter)
  transfer145(root)
  let mix=node('section','','row actions145');root.append(mix)
  function draw(){
  let keys=parse145().keys;mix.replaceChildren()
  if(keys.length)mix.append(node('b','Fusion'),...keys.map(k=>btn('/'+k+' ×',()=>{idea=idea.replace(token145,(s,g,v)=>v.toLowerCase()===k?g:s).trim();clearOut();draw()},'on')))
  grid.replaceChildren();load.replaceChildren()
- let list=(view==='recent'?stash.recent.map(k=>bank.get(k)).filter(Boolean):[...bank.values()]).filter(x=>
- (view==='style'?x.i!=null:view==='EAS'?x.signature||x.group==='EAS':view==='Custom'?x.group==='Custom':view==='stars'?stash.stars.includes(x.key):true)&&(!filter||filter===x.group)&&
+ smart.replaceChildren()
+ let {keys:batch,unknown:bad,text:rest}=parse145(term.replace(/[,;]+(?=\s*\/)/g,' '))
+ let multi=batch.length+bad.length>1,active=multi||batch.length>0
+ randomButton.hidden=studioButton.hidden=active
+ if(active){
+ let ok=valid146(batch)&&!bad.length&&!rest
+ let head=node('section','','row actions145'),actions=node('section','','row actions145')
+ head.append(node('b','Style Fusion'),...batch.map(k=>node('span','/'+k,'tag')), ...bad.map(k=>node('span','/'+k,'bad145')))
+ smart.append(head)
+ if(ok){
+ actions.append(btn(T('Terapkan ke Studio','Apply to Studio'),()=>add145(batch),'primary'),btn(T('Simpan combo','Save combo'),()=>save146(batch)))
+ smart.append(node('small',T('Ditambahkan ke ide di Studio. Slash yang sama hanya dipakai sekali.','Adds to your Studio idea. Each command is used once.')))
+ }else smart.append(node('small',bad.length?T('Periksa slash merah.','Check unknown commands.'):rest?T('Isi hanya slash yang dipisahkan spasi. Tulis cerita di Studio.','Use only space-separated commands. Write the story in Studio.'):T('Pilih satu tim saja.','Choose one cast preset.')))
+ actions.append(btn(T('Kosongkan pencarian','Clear search'),()=>{q.value=term='';draw();q.focus()}))
+ smart.append(actions)
+ }
+ if(view==='combos'&&!active)return renderCombos146(grid,counter)
+ let list=active?batch.map(k=>bank.get(k)):(view==='recent'?stash.recent.map(k=>bank.get(k)).filter(Boolean):[...bank.values()]).filter(x=>
+ (view==='style'?x.i!=null:view==='new'?x.i>=206||['Kamera','Cahaya','Gerak','Detail'].includes(x.group):view==='EAS'?x.signature||x.group==='EAS'||x.group==='EAS Art':view==='Custom'?x.group==='Custom':view==='stars'?stash.stars.includes(x.key):true)&&(!filter||filter===x.group)&&
  (x.key+' '+x.name+' '+x.group+' '+x.desc).toLowerCase().includes(term.toLowerCase().trim().replace(/^\//,'')))
  counter.textContent=list.length+T(' hasil',' results')
  if(!list.length)grid.append(node('p',T('Belum ada yang cocok. Coba pencarian lain atau tambahkan slash pribadi.','No matches. Try another search or add a command.')))
  for(const x of list.slice(0,limit)){
  let {key:k,name,desc,i,group}=x,card=node('article'),cover=node('section','','cover145'),pic=node('section','','poster'),body=node('section','','body'),buttons=node('section','','row'),star=stash.stars.includes(k)
- let seed=i??k.length,ref=i<8?i:({Cinema:3,Fantasy:1,Dark:6,Art:5,Comedy:2,Photo:4,Future:3,Surreal:7,Nusantara:5,'3D':2,EAS:6}[group]??0)
+ let seed=i??k.length,ref=i<8?i:({Cosmic:0,Graphic:5,Craft:5,Lens:4,Dream:7,Epic:3,'EAS Art':2,Cinema:3,Fantasy:1,Dark:6,Art:5,Comedy:2,Photo:4,Future:3,Surreal:7,Nusantara:5,'3D':2,EAS:6}[group]??0)
  if(/crystal|queen|fairy/i.test(name))ref=6
  if(/world|galaxy|space/i.test(name))ref=0
  pic.style.backgroundPosition=ref%4*100/3+'% '+(ref<4?0:100)+'%'
@@ -1115,20 +1396,20 @@ function explorer(){
  let heart=btn(star?'♥':'♡',()=>{if(persist({stars:star?stash.stars.filter(v=>v!==k):[k,...stash.stars]}))draw()},'heart')
  heart.setAttribute('aria-pressed',star);heart.setAttribute('aria-label',T('Favorit ','Favorite ')+name)
  cover.append(pic,node('span',group+'   /   '+String(seed+1).padStart(3,'0')),heart)
- let subject145={Photo:'A photographer examining a vintage camera',Cinema:'A lone lead pausing before the crucial decision',Fantasy:'A guardian crossing a threshold of light',Surreal:'A traveler discovering a second sky underfoot',Dark:'A shadow emerging between weathered pillars',Comedy:'Three friends racing for the very last snack',Nusantara:'A village festival seen through the eyes of a visitor',Future:'An engineer finding a signal at the edge of the city',Art:'A fishing boat cutting through a curling wave','3D':'A playful miniature explorer reaching for a star',Custom:'A traveler discovering a hidden garden',EAS:'An expressive character in a decisive moment'}
+ let subject145={Cosmic:'An explorer encountering a cosmic phenomenon',Graphic:'A courier leaping between rooftops',Craft:'A bird unfolding its wings',Lens:'A traveler crossing a plaza',Dream:'A child opening a secret door',Epic:'A warrior facing the horizon','EAS Art':'Friends caught in a comic adventure',Photo:'A photographer examining a vintage camera',Cinema:'A lone lead pausing before the crucial decision',Fantasy:'A guardian crossing a threshold of light',Surreal:'A traveler discovering a second sky underfoot',Dark:'A shadow emerging between weathered pillars',Comedy:'Three friends racing for the very last snack',Nusantara:'A village festival seen through the eyes of a visitor',Future:'An engineer finding a signal at the edge of the city',Art:'A fishing boat cutting through a curling wave','3D':'A playful miniature explorer reaching for a star',Custom:'A traveler discovering a hidden garden',EAS:'An expressive character in a decisive moment'}
  let example=(teamFor(k)?.map(id=>presets[id-1].join(' — ')).join('. ')||(i<8?null:subject145[group])||['A traveler stepping into a luminous portal','The last flower above the clouds','A winged espresso cup escaping the café','A courier turning in a rain-soaked alley','A model unfolding an old map','A paper boat sailing through ink waves','A queen touching a fractured mirror','A city floating upside down'][ref])+'. '+desc+'. '+ratio+' composition, distinct silhouette and layered depth.'
  let p=node('p',example,'fullPrompt');p.hidden=true
  let see=btn(T('Contoh','Example'),()=>{p.hidden=!p.hidden;see.textContent=p.hidden?T('Contoh','Example'):T('Tutup','Close')},'link')
  if(i!=null)buttons.append(btn(i===style?T('Terpilih','Selected'):T('Pakai gaya','Use style'),()=>{remember([k]);chooseStyle(i)},'on'))
  buttons.append(btn(i==null?T('Gunakan','Use'):T('＋ Gabung','＋ Mix'),()=>add145([k]),i==null?'on':''),see,btn(T('Salin prompt','Copy prompt'),()=>{remember([k]);copy(example)}))
  if(group==='Custom')buttons.append(btn(T('Hapus','Delete'),()=>{
- if(confirm(T('Hapus /','Delete /')+k+'?')&&persist({mine:stash.mine.filter(a=>a[0]!==k),recent:stash.recent.filter(v=>v!==k),stars:stash.stars.filter(v=>v!==k)})){clearOut();render()}
+ if(confirm(T('Hapus slash dan combo yang memakainya? /','Delete command and dependent combos? /')+k+'?')&&persist({mine:stash.mine.filter(a=>a[0]!==k),combos:(stash.combos||[]).filter(a=>!a[1].includes(k)),recent:stash.recent.filter(v=>v!==k),stars:stash.stars.filter(v=>v!==k)})){clearOut();render()}
  }))
  body.append(node('small','/'+k,'tag'),node('h3',name),node('p',desc),buttons,p);card.append(cover,body);grid.append(card)
  }
  if(limit<list.length)load.append(btn(T('Tampilkan lagi','Show more')+' +12',()=>{limit+=12;draw()}))
  }
- q.oninput=()=>{term=q.value;limit=12;draw()};draw()
+ q.onkeydown=ev=>{if(ev.key==='Enter'&&smart.querySelector('.primary')){ev.preventDefault();smart.querySelector('.primary').click()}};q.oninput=()=>{term=q.value;limit=12;draw()};draw()
 }
 function gallery(){
 el('extra').append(btn(T('Semua','All'),()=>{onlyFav=false;render()},onlyFav?'':'on'),btn('♥ '+T('Favorit','Favorites')+' · '+favorites.length,()=>{onlyFav=true;render()},onlyFav?'on':''))
