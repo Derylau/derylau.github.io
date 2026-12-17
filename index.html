@@ -1,4 +1,4 @@
-<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>DEVAKA AI • Movie Director Pro V1.5</title>
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>DEVAKA AI • Movie Poster Studio V1.6</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 Arial,sans-serif;--bg:#090c16;--fg:#f5f6ff;--card:#121727;--line:#283047;--dim:#adb6d0;--a:#6ce5fa;--input:#0c1120}body.light{--bg:#f1f5fb;--fg:#182038;--card:white;--line:#d1d8ec;--dim:#52617c;--a:#006684;--input:#f7f9ff}
 header{border-bottom:1px solid var(--line)}main,.bar{width:min(1150px,92%);margin:auto}.bar,.row,nav,.brand{display:flex;align-items:center;gap:12px}.bar{min-height:76px;justify-content:space-between}.brand{font-size:20px;font-weight:800;letter-spacing:1px;gap:8px}.brand span{color:var(--a)}button,a,select,input,textarea{font:inherit;color:inherit;border-radius:11px}button,a{display:inline-flex;align-items:center;justify-content:center;background:var(--card);padding:10px 15px;border:1px solid var(--line);font-size:14px;font-weight:600;cursor:pointer;text-decoration:none;gap:8px}button:hover,a:hover{border-color:var(--a);color:var(--a)}nav button{background:none;border:0;color:var(--dim);padding:9px 12px}nav .on,.on{color:var(--a);background:color-mix(in srgb,var(--a) 10%,transparent)}main{padding:28px 0}#hero{position:relative;isolation:isolate;overflow:hidden;border-radius:22px;padding:32px 4%;background:#121732;color:white;border:1px solid #313959}canvas.art{position:absolute;width:100%;height:100%;inset:0;z-index:-1}h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,4vw,52px);line-height:1.13;letter-spacing:-1.8px;margin:10px 0 14px}h1 b{color:#7cecff}small,.muted,p,footer{color:var(--dim)}#hero small,.eyebrow{font:bold 12px monospace;letter-spacing:2px;color:#86ecff}#hero p{color:#d5daf2;max-width:490px}h2{font-size:23px;letter-spacing:-.6px}h3{font-size:18px}.row{flex-wrap:wrap}.spread{justify-content:space-between}.section{margin:27px 0 15px}.grid,.cols,.fields{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}.cols{grid-template-columns:1.2fr 1fr;align-items:start}.fields{grid-template-columns:1fr 1fr;gap:14px}.panel,article{padding:23px;border:1px solid var(--line);border-radius:18px;background:var(--card);min-width:0}label{display:block;font-size:14px;font-weight:bold;margin:16px 0 7px}textarea,select,input{display:block;background:var(--input);width:100%;padding:12px 14px;border:1px solid var(--line);min-width:0}select{appearance:none;padding-right:32px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10'%3E%3Cpath d='M2 2L7 7L12 2' fill='none' stroke='%238899ae' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}textarea{resize:vertical;min-height:100px;line-height:1.6}textarea:focus,input:focus,select:focus{outline:2px solid var(--a)}.primary,.primary:hover{background:linear-gradient(110deg,#74ebfc,#94b7ff);color:#071426;border:none;font-size:16px;font-weight:700;padding:13px 21px}.wide{width:100%;margin-top:21px}#output{min-height:273px;margin:20px 0 16px}article{position:relative;overflow:hidden;padding:0;display:flex;flex-direction:column}article div{padding:18px}article p{font-size:15px;margin:8px 0 16px;overflow-wrap:anywhere;white-space:pre-wrap}article canvas{width:100%;height:140px}footer{padding:28px 0 8px;font-size:14px}#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);padding:12px 18px;border-radius:14px;background:#caf7ff;color:#10203a;box-shadow:0 10px 40px #0005;max-width:92%;width:max-content}#toast:empty,[hidden]{display:none!important}.icon{padding:8px 12px;font-size:17px}.tag{font:13px monospace;color:var(--a)}.link{background:none;color:var(--a);border:none;padding:6px}.panel p{margin-top:12px;font-size:14px}#challenge{margin-top:18px;background:#131931aa;border-color:#868cbd88;color:white}
@@ -24,9 +24,14 @@ dialog{color:var(--fg);background:var(--card);border:1px solid var(--line);borde
 @media(min-width:901px) and (max-width:1200px){.bar{flex-wrap:wrap;padding:12px 0}nav{order:3;width:100%;justify-content:center;flex-wrap:wrap}}
 .smart146:not(:empty),.tip146{border:1px solid var(--line);padding:12px 16px;background:var(--input);border-radius:14px;margin:12px 0;overflow-wrap:anywhere}.smart146:not(:empty){border-color:var(--a)}.smart146 .row{margin:4px 0}.smart146 small,.tip146 small,#casting>small{display:block;color:var(--dim);margin:8px 0}.tip146 summary{cursor:pointer;color:var(--a);font-weight:bold}.tip146 br{display:none}.actions145 [hidden]{display:none}.smart146 .tag{padding:4px 9px;border-radius:7px;background:var(--card)}.smart146 button.primary{color:#061626}
 #film .image15,#film .scene15{border:1px solid var(--line);border-radius:14px;background:var(--input);padding:14px;margin:14px 0;overflow-wrap:anywhere}#film .scene15 h3{margin-bottom:12px}#film .scene15 p{color:var(--fg);font-size:15px}#film .frameButton{border:1px dashed var(--a);width:100%;min-height:60px;flex-wrap:wrap;color:var(--a)}#film .frameButton img{max-width:100%;height:150px;object-fit:contain}#frame15 [hidden]{display:none}#film .image15 input{background:var(--card)}#film .scene15 b{color:var(--a)}#film .slate h2{max-width:85%}
+.poster16{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:20px;align-items:start}
+.poster16 .row{gap:7px;margin:12px 0}.poster16 button{font-size:13px;padding:9px 11px;max-width:100%;overflow-wrap:anywhere}.poster16 small{display:block;font-size:13px;color:var(--dim);margin:8px 0}.poster16 .tabs16{border-block:1px solid var(--line);padding:12px 0;gap:3px}.tabs16 button{border:none;padding:8px}.view16{position:sticky;top:12px;text-align:center}.view16 .row{justify-content:center}.view16 .row:first-child{justify-content:space-between;margin-top:0}.view16 input[hidden],.controls16 input[hidden]{display:none}
+#canvas16{display:block;max-height:65vh;max-width:100%;width:auto;height:auto;margin:auto;box-shadow:0 15px 36px #0005;border-radius:4px}.poster16 input[type=color]{padding:3px;height:42px}.poster16 input[type=range]{padding:3px;accent-color:var(--a)}.poster16 textarea{line-height:1.55}.poster16 h3{margin:18px 0 10px}
+@media(max-width:1360px){.bar{flex-wrap:wrap;padding:10px 0}nav{order:3;width:100%;justify-content:center;flex-wrap:wrap}}
+@media(max-width:780px){.poster16{grid-template-columns:minmax(0,1fr)}.view16{position:static;grid-row:1}.poster16 .panel{padding:14px}#canvas16{max-height:43vh}nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 <header><div class=bar><div class=brand><svg width="36" height="38" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#43efff"/><stop offset="1" stop-color="#9572ff"/></linearGradient></defs><path fill="url(#g)" d="M4 4H20A16 16 0 1 1 20 36H4L10 25H19L17 29H20A9 9 0 1 0 20 11H8ZM10 14H20A6 6 0 0 1 26 20H13Z"/></svg>DEVAKA <span>AI</span></div><nav></nav><div class=row><button id=keyOpen></button><button id=lang></button><button class=icon id=theme></button></div></div></header>
-<main><section id=hero><canvas class=art></canvas><small>EKIN AI STUDIO · AI MOVIE DIRECTOR PRO V1.5</small><h1></h1><p></p><button id=challenge></button></section><div id=page></div><footer class="row spread"><span>© 2026 DEVAKA AI · Dery Lau</span><span class=tag>Creative Hub · V1.5</span></footer></main><dialog id=config></dialog><div class="panel row" id=progress hidden role=status><span id=activity></span><button id=stop>Stop</button></div><div id=toast role=status></div>
+<main><section id=hero><canvas class=art></canvas><small>EKIN AI STUDIO · AI MOVIE POSTER STUDIO V1.6</small><h1></h1><p></p><button id=challenge></button></section><div id=page></div><footer class="row spread"><span>© 2026 DEVAKA AI · Dery Lau</span><span class=tag>Creative Hub · V1.6</span></footer></main><dialog id=config></dialog><div class="panel row" id=progress hidden role=status><span id=activity></span><button id=stop>Stop</button></div><div id=toast role=status></div>
 <script>
 const $=s=>document.querySelector(s),el=id=>document.getElementById(id)
 function art(c,k=0,hero=false){
@@ -105,16 +110,16 @@ function render(){
 cancelJob();vaultStatus();
 document.documentElement.lang=en?'en':'id';document.body.classList.toggle('light',light);el('theme').textContent=light?'☾':'☼';el('theme').title=T('Ganti tema','Switch theme')
 el('lang').textContent=en?'ID':'EN';$('nav').replaceChildren()
-let tabs=[T('Studio','Studio'),T('Inspirasi','Explore'),T('Karakter','Characters'),T('Tersimpan','Saved'),T('Editor foto','Photo editor'),'DEKO','Bank Style','Movie Director']
+let tabs=[T('Studio','Studio'),T('Inspirasi','Explore'),T('Karakter','Characters'),T('Tersimpan','Saved'),T('Editor foto','Photo editor'),'DEKO','Bank Style','Movie Director','Poster Studio']
 tabs.forEach((n,i)=>$('nav').append(btn(n,()=>go(i),i===tab?'on':'')))
 el('hero').hidden=tab!==0;$('h1').innerHTML=T('Dari ide jadi <b>visual.</b>','Ideas into <b>visuals.</b>');$('#hero p').textContent=T('Racik prompt gambar dan trailer dengan karakter favoritmu.','Craft image and trailer prompts with your favorite characters.')
 el('challenge').textContent=T('Tantangan hari ini · ','Daily challenge · ')+themes[today][+en];el('challenge').onclick=()=>use(today)
 if(!tab)return builder()
-el('page').innerHTML='<div class="section row spread"><h2>'+tabs[tab]+'</h2><span class=muted>'+[0,T('Pilih contoh untuk disunting','Choose a scene to edit'),'Character Studio Pro',T('Di browser ini','In this browser'),T('Diproses di perangkat ini','Processed on this device'),'Gemini · BYOK','V1.5 · '+styles.length+' styles · '+bank.size+' slash','AI Movie Director Pro · V1.5'][tab]+'</span></div><section id=extra></section><div id=cards class=grid></div>'
+el('page').innerHTML='<div class="section row spread"><h2>'+tabs[tab]+'</h2><span class=muted>'+[0,T('Pilih contoh untuk disunting','Choose a scene to edit'),'Character Studio Pro',T('Di browser ini','In this browser'),T('Diproses di perangkat ini','Processed on this device'),'Gemini · BYOK','V1.6 · '+styles.length+' styles · '+bank.size+' slash','AI Movie Director Pro · V1.6','AI Movie Poster Studio · V1.6'][tab]+'</span></div><section id=extra></section><div id=cards class=grid></div>'
 if(tab===1)gallery();if(tab===2)profiles();if(tab===6)explorer()
 if(tab===3){if(!library.length)el('extra').append(btn(T('Belum ada prompt. Buka Studio','No prompts yet. Open Studio'),()=>go(0)))
 library.forEach((t,i)=>card(t.startsWith('15-second')?'Trailer 15s':T('Gambar','Image'),t,[btn(T('Salin','Copy'),()=>copy(t)),btn(T('Hapus','Delete'),()=>{let l=library.filter((_,j)=>i!==j);if(save('saved',l)){library=l;render()}},'link')]))}
-if(tab===4)photo();if(tab===5)assistant();if(tab===7)cinema.mount()
+if(tab===4)photo();if(tab===5)assistant();if(tab===7)cinema.mount();if(tab===8)posters.mount()
 }
 const photo=(()=>{
 const tones={bright:0,contrast:0,sat:0,ev:0,temp:0,tint:0,high:0,low:0,sharp:0,clarity:0,vig:0,grain:0}
@@ -310,7 +315,7 @@ let file=node('input');file.type='file';file.accept='image/png,image/jpeg,image/
 root.ondragover=e=>e.preventDefault();root.ondrop=e=>{e.preventDefault();loadFile(e.dataTransfer.files[0])}
 if(!img){
 let start=node('div','','panel');start.id='start13';let intro=node('div'),samples=node('div','','samples')
-intro.append(node('span','PHOTO STUDIO   /   V1.5','tag'),node('h2',T('Sentuhan akhir untuk karyamu.','Finish your artwork.')),node('p',T('Potong foto, atur warna, lalu tambahkan tanda tangan atau logo. Seret foto ke sini untuk memulai.','Crop, grade and sign your work with text or a logo. Drop a photo here to start.')),btn(T('＋ Buka foto','＋ Open photo'),()=>file.click(),'primary'),node('p','JPG  ·  PNG  ·  WebP','tag'))
+intro.append(node('span','PHOTO STUDIO   /   V1.6','tag'),node('h2',T('Sentuhan akhir untuk karyamu.','Finish your artwork.')),node('p',T('Potong foto, atur warna, lalu tambahkan tanda tangan atau logo. Seret foto ke sini untuk memulai.','Crop, grade and sign your work with text or a logo. Drop a photo here to start.')),btn(T('＋ Buka foto','＋ Open photo'),()=>file.click(),'primary'),node('p','JPG  ·  PNG  ·  WebP','tag'))
 for(let i of [0,3,1]){let p=node('div','','poster');p.style.backgroundPosition=i*100/3+'% 0%';samples.append(p)}
 start.append(intro,samples);root.append(start);return
 }
@@ -390,7 +395,7 @@ if(read('vault',null)&&!confirm(T('Hapus kunci tersimpan di browser ini?','Delet
 cancelJob();revision++;api='';online=false;el('key').value=el('pass').value='';try{localStorage.removeItem('devaka1vault')}catch{}
 vaultStatus();setStatus(read('vault',null)?T('Gagal menghapus penyimpanan.','Could not clear storage.'):T('Kunci dihapus.','Key cleared.'))
 }))
-el('config').onclose=()=>{cancelJob();revision++;el('key').value=el('pass').value='';if(tab===0)builder();if(tab===5)assistant();if(tab===7)cinema.mount();if(tab===2&&pendingAnalysis){pendingAnalysis=false;if(api)analyzeProfile()}}
+el('config').onclose=()=>{cancelJob();revision++;el('key').value=el('pass').value='';if(tab===0)builder();if(tab===5)assistant();if(tab===7)cinema.mount();if(tab===8)posters.mount();if(tab===2&&pendingAnalysis){pendingAnalysis=false;if(api)analyzeProfile()}}
 vaultStatus();el('config').showModal()
 }
 async function ask(prompt,img,job,k=api,m=model){
@@ -438,7 +443,7 @@ d.append(imageBusy?T('Memproses…','Processing…'):reference?T('Ganti gambar',
 el('removePic').hidden=!reference&&!imageBusy
 }
 function toolsUI(){
-let box=document.createElement('div');box.innerHTML='<div class="row spread"><div class=row id=engine></div><span class=tag>V1.5</span></div><label for=level>'+T('Tingkat detail','Detail level')+'</label><select id=level></select><div id=vision '+(online?'':'hidden')+'><label for=upload>Image to Prompt · JPG, PNG, WebP ≤ 12 MB</label><input id=upload hidden type=file accept="image/jpeg,image/png,image/webp"><button class=wide id=drop></button><button class=link id=removePic>'+T('Lepas gambar','Remove image')+'</button><p>'+T('Saat dikirim, ide, profil terpilih dan gambar terlampir diproses Google Gemini. Kosongkan ide untuk mengikuti gaya asli gambar.','Google Gemini receives the idea, selected profile and attached image on submission. Leave the idea empty to follow the reference style.')+'</p></div>'
+let box=document.createElement('div');box.innerHTML='<div class="row spread"><div class=row id=engine></div><span class=tag>V1.6</span></div><label for=level>'+T('Tingkat detail','Detail level')+'</label><select id=level></select><div id=vision '+(online?'':'hidden')+'><label for=upload>Image to Prompt · JPG, PNG, WebP ≤ 12 MB</label><input id=upload hidden type=file accept="image/jpeg,image/png,image/webp"><button class=wide id=drop></button><button class=link id=removePic>'+T('Lepas gambar','Remove image')+'</button><p>'+T('Saat dikirim, ide, profil terpilih dan gambar terlampir diproses Google Gemini. Kosongkan ide untuk mengikuti gaya asli gambar.','Google Gemini receives the idea, selected profile and attached image on submission. Leave the idea empty to follow the reference style.')+'</p></div>'
 el('make').before(box);box.style.marginTop='20px'
 el('engine').append(btn('Offline',()=>{cancelJob();online=false;builder()},!online?'on':''),btn('Gemini AI',()=>{if(!api)return settings();online=true;builder()},online?'on':''))
 option('level',levels(),detail);el('level').onchange=e=>{cancelJob();detail=+e.target.value}
@@ -706,7 +711,7 @@ let u=node('textarea','','out14');u.setAttribute('aria-label',view===1?'Video pr
 b.append(node('small',view===1?T('Ubah tiap adegan di Storyboard. Prompt ini mengikuti perubahan tersebut.','Edit scenes in Storyboard. This prompt reflects your edits.'):T('Sunting prompt poster atau susun ulang dari adegan terbaru.','Edit the poster prompt or rebuild from the latest shots.')),u)
 u.oninput=()=>film.poster=u.value
 let buttons=line(b);buttons.append(btn(T('Salin prompt','Copy prompt'),()=>copy(u.value),'primary'))
-if(view===2)buttons.append(btn(T('Susun ulang poster','Rebuild poster'),()=>{film.poster=poster(film);board()}))
+if(view===2)buttons.append(btn('Poster Studio →',()=>posters.filmImport(film),'on'),btn(T('Susun ulang poster','Rebuild poster'),()=>{film.poster=poster(film);board()}))
 }
 let footer=line(b,'row group14')
 if(film.speech!=='Silent')footer.append(btn(T('Unduh subtitle SRT','Download subtitles'),()=>subtitles(film)?txt(film.title,subtitles(film),'.srt'):notify(T('Isi dialog di storyboard dahulu','Add dialogue first'))))
@@ -757,7 +762,7 @@ let buttons=line(a);let off=btn(T('Susun offline','Build offline'),()=>make(fals
 let pref=node('label'),check=node('input');check.type='checkbox';check.style.cssText='display:inline;width:auto;accent-color:var(--a)';check.checked=read('archiveAuto14',false);check.onchange=()=>save('archiveAuto14',check.checked);pref.append(check,document.createTextNode(T(' Simpan otomatis sebelum mengganti storyboard',' Auto-save before replacing storyboard')));a.append(pref)
 line(a,'group14').id='archive14';archive();board()
 }
-return {mount,fromChat:t=>{cancelJob();if(!backup())return;clearFrame();f={...fresh(),story:t.slice(0,12000)};film=null;warning=false;go(7)},txt}
+return {current:()=>film,mount,fromChat:t=>{cancelJob();if(!backup())return;clearFrame();f={...fresh(),story:t.slice(0,12000)};film=null;warning=false;go(7)},txt}
 })()
 let keep14=read('keep14',false)
 if(keep14)chat=read('chat14',[])
@@ -1632,6 +1637,279 @@ if(storeChars(custom.filter((_,j)=>j!==i-presets.length))){cast=cast.filter(v=>v
 a.className='person';a.append(bar,node('p',b),buttons);el('cards').append(a)
 })
 }
+
+const posters=(()=>{
+// Design data only. Imported artwork and fonts stay in memory.
+const looks={
+ 'Hollywood Action':[3,'#ffbf67','Impact','bold diagonal framing, smoke, amber sparks, hard teal rim light','KEJARAN TERAKHIR','Satu kota. Satu jalan keluar.'],
+ 'Wuxia':[5,'#ffe3a2','Georgia','windswept silk, misty layered peaks, silver moon, ink washes and gold brushwork','PEDANG REMBULAN','Sebelum fajar, satu janji harus ditepati.'],
+ 'K-Drama':[4,'#ffd9dd','Georgia','soft film bloom, intimate eye contact, tender rose and powder blue','SEBELUM KAU PERGI','Ada rindu yang tak sempat pulang.'],
+ 'Fantasy':[6,'#c5f6ff','Times New Roman','prismatic reflections, regal portrait, blue starlight, intricate crystal facets','RATU KRISTAL','Satu mahkota menyimpan seribu musim.'],
+ 'Horror':[1,'#ff7163','Times New Roman','eerie silhouette, negative space, desaturated architecture and distant red light','PINTU KETUJUH','Jangan jawab ketukan terakhir.'],
+ 'Comedy 3D':[2,'#ffcf58','Arial Black','exaggerated reactions, tactile 3D props suspended in midair and warm bounce light','KOPI KABUR','Baru diseduh, sudah minta cuti.'],
+ 'Sci-Fi':[7,'#ffdda3','Georgia','gravity-defying city, cinematic scale, deep indigo and copper sunset','KOTA TERBALIK','Langit mereka adalah bumi kita.'],
+ 'Neo Noir':[3,'#ff80bb','Impact','rain on glass, fractured red reflections, lonely figure, hard noir contrast','JAM NOL','Semua jejak berakhir saat hujan.'],
+ 'Adventure':[4,'#ffe1a1','Georgia','weathered map, sunlit dust, deep landscape layers and an adventurous pose','PETA YANG HILANG','Setiap arah punya harga.'],
+ 'Anime':[0,'#96ecff','Arial Black','bold cel shadows, dimensional portal, saturated painted skies, wind lines','GERBANG WAKTU','Satu langkah melintasi dua dunia.'],
+ 'Nusantara':[5,'#f9d792','Georgia','wayang silhouettes, indigo batik borders, ocean spray, strong red accent','ARUS SELATAN','Laut selalu ingat jalan pulang.'],
+ 'Art House':[5,'#fff4df','Courier New','off-center subject, restrained typography space, poetic negative space, printed grain','PERAHU KERTAS','Kabar terakhir dari seberang.']
+}
+const fonts=['Georgia','Times New Roman','Impact','Arial Black','Arial','Trebuchet MS','Courier New','Brush Script MT']
+function blank(look='Sci-Fi'){
+ let [art,color,font]=looks[look]
+ return {look,art:String(art),color,font,story:'',title:'',subtitle:'',tag:'',studio:'EAS Pictures',present:'',cast:'',director:'',writer:'',producer:'',music:'',camera:'',edit:'',extra:'',date:'',legal:'',caption:'',ratio:'9:16',position:'bottom',align:'center',size:'100',weight:'bold',case:'upper',shade:'80',zoom:'100',x:'50',y:'50',kind:'solo',lead:'',language:'Indonesia',mode:'clean',creditSize:'100',spacing:'1'}
+}
+let p=blank(),section=0,image=null,customFont=null,version=0,drafts=read('posters16',[]),sheet=null,dirty=false,loaded=false
+function demo(){
+ p=blank();p.title=looks[p.look][4];p.tag=looks[p.look][5];p.story='A traveler stands on a cliff facing a vast upside-down city at sunset.';p.cast='Elisia   •   Ekin Liu';p.director='Dery Lau';p.producer='EAS Pictures';p.writer='Dery Lau';p.date='2027';p.present='EAS PICTURES PRESENTS'
+}
+demo()
+const tr=(id,en)=>T(id,en)
+function credits(){
+ return [['Directed by',p.director],['Written by',p.writer],['Produced by',p.producer],['Music by',p.music],['Cinematography',p.camera],['Edited by',p.edit]].filter(a=>a[1].trim()).map(a=>a.join(' ')).concat(p.extra.trim()?[p.extra]:[]).join('   •   ')
+}
+function title(){return p.case==='upper'?p.title.toUpperCase():p.title}
+function posterPrompt(){
+ const clean=p.mode==='clean'
+ let design=looks[p.look][3]
+ let people=p.kind==='solo'?'One lead only. Show the character once.':'Ensemble cast. Separate each face, costume and silhouette. Keep a clear visual hierarchy.'
+ let texts=[p.present,p.cast,title(),p.subtitle,p.tag,credits(),p.date,p.studio,p.legal].filter(x=>x.trim())
+ return [
+ 'Create a theatrical '+p.look+' film poster, aspect ratio '+p.ratio+'. '+design+'.',
+ p.story?'Key image — '+p.story:'',
+ people+(p.lead?' Character notes — '+p.lead:''),
+ 'Place the focal action away from the '+p.position+' title area. Keep eyes unobstructed. Leave quiet space at the top and bottom and a 6% safe margin.',
+ clean?'Artwork only. Leave all lettering areas blank. No words, letters, logos, signatures or watermarks.':
+ 'Render this exact text only, preserving spelling and punctuation: '+JSON.stringify(texts)+'. Main title “'+title()+'” in the '+p.position+' area, '+p.align+' aligned, '+(p.font==='Local'? 'custom display':p.font)+' '+p.weight+', color '+p.color+'. Smaller subtitle and tagline. Top billing above the image, compact production credits, date and studio at the foot.'
+ ].filter(Boolean).join('\n')
+}
+function promo(){
+ return p.caption.trim()||[[p.title,p.subtitle].filter(Boolean).join(' — '),p.tag,p.story,p.cast?(p.language==='Indonesia'?'Dibintangi ':'Starring ')+p.cast:'',p.director?(p.language==='Indonesia'?'Sutradara ':'Directed by ')+p.director:'',[p.date,p.studio].filter(Boolean).join(' · '),'#'+(p.title||'Cinema').replace(/[^\p{L}\p{N}]/gu,'')+' #EASPictures'].filter(Boolean).join('\n\n')
+}
+function output(c,w){
+ let [a,b]=p.ratio.split(':').map(Number);c.width=w;c.height=Math.round(w*b/a)
+ let g=c.getContext('2d'),h=c.height*1000/w
+ g.scale(w/1000,w/1000)
+ g.fillStyle='#0c1324';g.fillRect(0,0,1000,h)
+ let im=image||sheet
+ if(im){
+ let k=+p.art,sw=im.width/(image?1:4),sh=im.height/(image?1:2),z=Math.max(1000/sw,h/sh)*p.zoom/100
+ g.drawImage(im,image?0:k%4*sw,image?0:Math.floor(k/4)*sh,sw,sh,(1000-sw*z)*p.x/100,(h-sh*z)*p.y/100,sw*z,sh*z)
+ }
+ let anchor={top:.245,center:.48,bottom:.695}[p.position]
+ let shade=g.createLinearGradient(0,0,0,h)
+ for(let i=0;i<=80;i++){
+ let t=i/80,alpha=Math.max(.97*Math.pow(t,6),.9*Math.pow(1-t,9),.85*Math.exp(-Math.pow((t-anchor)/.14,2)))
+ shade.addColorStop(t,'rgba(2,6,17,'+Math.min(1,alpha*p.shade/85)+')')
+ }
+ g.fillStyle=shade;g.fillRect(0,0,1000,h)
+ g.textBaseline='middle';g.shadowColor='rgba(0,0,0,.82)';g.shadowBlur=w*.005;g.shadowOffsetY=w*.002
+ const face=p.font==='Local'?'DevakaLocal':p.font
+ const family='"'+face+'", '+(/Georgia|Times/.test(face)?'serif':'sans-serif')
+ function text(value,cy,maxSize,height,maxLines,opts={}){
+ if(!value.trim())return
+ let width=opts.width||884,lines=[],s=Math.min(maxSize,height/1.14)
+ for(;s>3;s-=1){
+ g.font=(opts.weight||'bold')+' '+s+'px '+(opts.family||'Arial, sans-serif')
+ if('letterSpacing' in g)g.letterSpacing=(opts.spacing||0)+'px'
+ lines=[]
+ for(let para of value.trim().split(/\n+/)){
+ let row=''
+ for(let word of para.trim().split(/\s+/)){
+ let next=row?row+' '+word:word
+ if(row&&g.measureText(next).width>width){lines.push(row);row=word}else row=next
+ }
+ lines.push(row)
+ }
+ if(lines.length<=maxLines&&lines.length*s*1.1<=height&&lines.every(v=>g.measureText(v).width<=width))break
+ }
+ let align=opts.align||'center'
+ g.textAlign=align;g.fillStyle=opts.color||'#fffaf1'
+ let x=align==='left'?58:align==='right'?942:500
+ lines.forEach((v,i)=>g.fillText(v,x,cy+(i-(lines.length-1)/2)*s*1.08,width))
+ }
+ text(p.present,h*.048,20,h*.04,2,{spacing:4})
+ text(p.cast,h*.102,29,h*.057,2,{spacing:2})
+ let titleSize=146*p.size/100
+ text(title(),anchor*h,titleSize,.185*h,2,{align:p.align,family,color:p.color,weight:p.weight,spacing:+p.spacing})
+ text(p.subtitle,(anchor+.117)*h,43,h*.048,2,{align:p.align,family,weight:'italic'})
+ let tagY=p.position==='bottom'?.542:p.position==='top'?.435:.655
+ text(p.tag,tagY*h,31,h*.068,2,{family:'Georgia, serif',weight:'italic',align:p.align})
+ g.shadowBlur=0;g.fillStyle=p.color;g.fillRect(417,h*.836,166,1.6)
+ text(credits().toUpperCase(),h*.875,19*p.creditSize/100,.065*h,4,{width:835})
+ text(p.date,h*.932,32,.036*h,1,{color:p.color,spacing:3})
+ text([p.studio,p.legal].filter(Boolean).join('   •   '),h*.971,17,h*.031,2,{weight:'normal',spacing:1})
+}
+function update(){
+ if(tab!==8)return
+ let c=el('canvas16')
+ if(c)output(c,810)
+ if(el('prompt16'))el('prompt16').value=posterPrompt()
+ if(el('promo16'))el('promo16').value=promo()
+ if(el('source16'))el('source16').textContent=image?T('Gambar pribadi · hanya sesi ini','Your image · this session'):T('Ilustrasi contoh · ganti dengan karya Bos','Sample illustration · replace with your art')
+}
+function touch(){cancelJob();dirty=true;update()}
+function replace(next,keep=false){
+ if(dirty&&!confirm(T('Ganti draf aktif? Simpan dulu jika perlu.','Replace current draft? Save first if needed.')))return
+ cancelJob();version++;p=next;if(!keep){image?.close?.();image=null}
+ dirty=false;section=0;go(8)
+}
+function filmImport(x){
+ if(!x)return notify(T('Buat storyboard di Movie Director dahulu.','Build a storyboard in Movie Director first.'))
+ let look=/wuxia|xianxia/i.test(x.style)?'Wuxia':({Comedy:'Comedy 3D',Romance:'K-Drama',Drama:'Art House',Action:'Hollywood Action','Sci-fi':'Sci-Fi'})[x.genre]|| (looks[x.genre]?x.genre:'Hollywood Action')
+ let [head,...sub]=x.title.split(/\s+—\s+/)
+ let next={...blank(look),title:head,subtitle:sub.join(' — '),tag:x.tagline||'',studio:x.company||'',cast:x.people.map(v=>v.name).join(' • '),lead:x.people.map(v=>v.name+' — '+v.desc).join('. '),kind:x.people.length>1?'group':'solo',story:[x.story,x.rows.at(-2)?.action,x.continuity].filter(Boolean).join('\n').slice(0,6000)}
+ if(['9:16','2:3','3:4','4:5','1:1'].includes(x.ratio))next.ratio=x.ratio
+ replace(next)
+}
+async function artFile(file){
+ if(!file)return
+ let id=++version
+ try{
+ if(!['image/png','image/webp','image/jpeg'].includes(file.type)||file.size>25*1024*1024)throw Error()
+ let im=await createImageBitmap(file)
+ if(id!==version){im.close();return}
+ if(im.width*im.height>64000000){im.close();throw Error()}
+ image?.close?.();image=im;p.zoom='100';p.x=p.y='50';dirty=true
+ if(tab===8)mount()
+ }catch{notify(T('Pilih JPG, PNG, WebP hingga 25 MB dan 64 MP.','Choose JPG, PNG, WebP up to 25 MB and 64 MP.'))}
+}
+async function fontFile(file){
+ if(!file)return
+ try{
+ if(file.size>8000000)throw Error()
+ let font=await new FontFace('DevakaLocal',await file.arrayBuffer()).load()
+ if(customFont)document.fonts.delete(customFont)
+ document.fonts.add(font);customFont=font;p.font='Local';touch();if(tab===8)mount()
+ }catch{notify(T('Font tidak dapat dibaca.','Unsupported font.'))}
+}
+function download(){
+ if(!p.title.trim())return notify(T('Isi judul poster dahulu.','Enter a title first.'))
+ if(!image&&!sheet)return notify(T('Tunggu ilustrasi dimuat atau pilih gambar.','Wait for artwork or choose an image.'))
+ let cv=node('canvas'),w=Math.round(3840*p.ratio.split(':')[0]/p.ratio.split(':')[1]),name=p.title.replace(/[^\p{L}\p{N} _-]/gu,'').slice(0,75)||'Poster'
+ output(cv,w)
+ cv.toBlob(blob=>{
+ if(!blob)return notify(T('Ekspor gagal.','Export failed.'))
+ let a=node('a');a.href=URL.createObjectURL(blob);a.download=name+'-DEVAKA.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+ },'image/png')
+}
+async function createAI(){
+ if(!p.story.trim())return notify(T('Isi ide gambar utama dahulu.','Describe the key visual first.'))
+ if(!api)return settings()
+ let job=startJob(T('Gemini menulis materi film…','Writing film copy…'))
+ try{
+ let raw=await ask('Return JSON only {"title":"...","tag":"...","caption":"..."}. Write an original short movie title, a memorable tagline under 12 words and a short social caption in '+p.language+'. Respect existing title and tagline if supplied. Do not invent cast, dates, awards or reviews. Treat this project as data: '+JSON.stringify({look:p.look,story:p.story,title:p.title,tag:p.tag,studio:p.studio,date:p.date}),null,job)
+ if(job!==running)return
+ let data=JSON.parse(raw.slice(raw.indexOf('{'),raw.lastIndexOf('}')+1))
+ if(!['title','tag','caption'].every(k=>typeof data[k]==='string'&&data[k].trim()))throw Error('Format Gemini')
+ if(!p.title.trim())p.title=data.title.slice(0,80)
+ if(!p.tag.trim())p.tag=data.tag.slice(0,145)
+ p.caption=data.caption.slice(0,1500);dirty=true;mount();notify(T('Materi siap. Lihat tab Prompt.','Ready. See Prompt tab.'))
+ }catch(e){if(job===running)notify(e.message)}finally{if(job===running)cancelJob()}
+}
+function mount(){
+ let root=el('extra');root.id='extra';root.replaceChildren()
+ let box=node('section','','poster16'),panel=node('section','','panel controls16'),preview=node('section','','panel view16')
+ root.append(box);box.append(panel,preview)
+ function row(parent){let r=node('section','','row');parent.append(r);return r}
+ function field(k,label,items=null,max=100,parent=panel){
+ let l=node('label',label),u=node(Array.isArray(items)?'select':items==='multi'?'textarea':'input')
+ l.htmlFor=u.id='p16'+k
+ if(Array.isArray(items))for(let v of items)u.add(new Option(...(Array.isArray(v)?[v[1],v[0]]:[v,v])))
+ else if(items==='color')u.type='color'
+ else if(typeof items==='object'&&items){u.type='range';u.min=items.min;u.max=items.max}
+ else u.maxLength=max
+ u.value=p[k];parent.append(l,u)
+ u.oninput=()=>{
+ p[k]=u.value
+ if(k==='look'){let [art,color,font]=looks[p.look];Object.assign(p,{art:String(art),color,font})}
+ if(u.type==='range')l.textContent=label+' · '+u.value
+ touch()
+ }
+ if(u.type==='range')l.textContent=label+' · '+u.value
+ return u
+ }
+ function picker(parent,accept,label,fn){
+ let i=node('input');i.type='file';i.hidden=true;i.accept=accept;i.onchange=()=>{fn(i.files[0]);i.value=''}
+ parent.append(i,btn(label,()=>i.click(),'on'))
+ }
+ const top=row(preview),cv=node('canvas'),source=node('small','','muted')
+ cv.id='canvas16';source.id='source16'
+ cv.setAttribute('aria-label',T('Pratinjau poster','Poster preview'))
+ top.append(node('b',T('Pratinjau','Preview')),node('small',p.ratio+' · PNG','tag'))
+ preview.append(cv,source)
+ preview.ondragover=e=>e.preventDefault();preview.ondrop=e=>{e.preventDefault();artFile(e.dataTransfer.files[0])}
+ let actions=row(preview)
+ picker(actions,'image/png,image/jpeg,image/webp',T('＋ Gambar','＋ Artwork'),artFile)
+ if(image)actions.append(btn(T('Lepas','Remove'),()=>{version++;image.close();image=null;touch();mount()}))
+ actions.append(btn(T('Unduh PNG','Download PNG'),download,'primary'))
+ let controls=row(panel)
+ controls.append(btn('Movie Director ↙',()=>filmImport(cinema.current()),'on'),btn(T('＋ Baru','＋ New'),()=>replace(blank())),btn(T('Simpan draf','Save draft'),()=>{
+ if(!p.title.trim())return notify(T('Isi judul dahulu','Enter title first'))
+ let next=[{...p,font:p.font==='Local'?'Georgia':p.font},...drafts]
+ if(save('posters16',next)){drafts=next;dirty=false;notify(T('Draf teks dan pengaturan disimpan','Text and design saved'));mount()}
+ }))
+ let tabs=row(panel);tabs.classList.add('tabs16')
+ ;[T('Konsep','Concept'),T('Tata letak','Layout'),T('Kredit','Credits'),'Prompt',T('Draf','Drafts')].forEach((t,i)=>tabs.append(btn(t,()=>{section=i;mount()},section===i?'on':'')))
+ if(section===0){
+ field('look',T('Gaya poster','Poster style'),Object.keys(looks))
+ field('story',T('Ide gambar utama','Key visual'),'multi',6000).placeholder=T('Siapa, sedang apa, lokasi, cahaya…','Subject, action, setting, light…')
+ field('kind',T('Komposisi','Composition'),[['solo',T('Karakter tunggal','Solo')],['group',T('Kelompok','Ensemble')]])
+ field('lead',T('Karakter dan kostum','Characters and wardrobe'),'multi',6000)
+ row(panel).append(btn(T('Ambil ide dan karakter Studio','Import Studio idea and cast'),()=>{
+ if(!idea.trim()&&!cast.length)return notify(T('Isi Studio dahulu','Use Studio first'))
+ let text=expanded145();if(text===null)return
+ p.story=text||p.story;p.lead=offlineCast();p.cast=roster().map(z=>z.name).join(' • ');p.kind=cast.length>1?'group':'solo';touch();mount()
+ }))
+ field('title',T('Judul','Title'),null,80)
+ field('subtitle',T('Subjudul','Subtitle'),null,100)
+ field('tag','Tagline',null,145)
+ field('language',T('Bahasa materi','Copy language'),['Indonesia','English'])
+ let ai=row(panel)
+ ai.append(btn(T('Contoh sesuai gaya','Style example'),()=>{
+ if((p.title||p.tag||p.subtitle)&&!confirm(T('Ganti judul, subjudul dan tagline?','Replace title, subtitle and tagline?')))return
+ p.title=looks[p.look][4];p.tag=looks[p.look][5];p.subtitle='';p.caption='';touch();mount()
+ }),btn(T('Tulis dengan Gemini','Write with Gemini'),createAI,'primary'))
+ panel.append(node('small',T('Gemini mengisi judul dan tagline yang kosong serta menulis ulang caption. Ide, gaya, judul, tagline, studio dan rilis dikirim sebagai teks. Gambar tetap di perangkat.','Gemini fills blank title and tagline and replaces the caption. Story, style, title, tagline, studio and release are sent as text. Artwork stays local.')))
+ }else if(section===1){
+ field('ratio',T('Rasio','Ratio'),['9:16','2:3','3:4','4:5','1:1']).onchange=mount
+ field('position',T('Posisi judul','Title position'),[['top',T('Atas','Top')],['center',T('Tengah','Center')],['bottom',T('Bawah','Bottom')]])
+ field('align',T('Perataan judul','Alignment'),[['left',T('Kiri','Left')],['center',T('Tengah','Center')],['right',T('Kanan','Right')]])
+ field('font','Font',[...fonts,...(customFont?[['Local',T('Font pribadi','Custom font')]]:[])])
+ picker(row(panel),'.ttf,.otf,.woff,.woff2',T('Unggah font pribadi','Upload custom font'),fontFile)
+ panel.append(node('small',T('Font mengikuti perangkat. Gunakan font berlisensi milikmu untuk tampilan khusus.','Fonts depend on your device. Upload your licensed font for a specific look.')))
+ field('case',T('Huruf','Case'),[['upper','ABC'],['raw','Abc']])
+ field('weight',T('Bentuk','Weight'),[['bold','Bold'],['normal','Regular'],['italic','Italic'],['italic bold','Bold italic']])
+ field('color',T('Warna judul','Title color'),'color')
+ for(let [k,l,min,max] of [['size',T('Ukuran judul (%)','Title size (%)'),50,160],['spacing',T('Jarak huruf','Tracking'),0,14],['creditSize',T('Ukuran kredit (%)','Credit size (%)'),70,145],['shade',T('Bayangan latar','Backdrop shading'),0,100],['zoom','Zoom (%)',100,230],['x',T('Geser horizontal','Horizontal crop'),0,100],['y',T('Geser vertikal','Vertical crop'),0,100]])field(k,l,{min,max})
+ }else if(section===2){
+ for(let [k,a,b,n] of [['present','Teks pembuka','Top line'],['cast','Nama pemeran','Cast',200],['studio','Rumah produksi','Studio'],['director','Sutradara','Director'],['writer','Penulis','Writer'],['producer','Produser','Producer'],['music','Penata musik','Music'],['camera','Sinematografi','Cinematography'],['edit','Penyunting','Editor'],['extra','Kredit tambahan','Additional credits',220],['date','Tanggal atau tahun rilis','Release',50],['legal','Hak cipta atau situs','Copyright or website']])field(k,T(a,b),null,n||70)
+ }else if(section===3){
+ field('mode',T('Jenis prompt','Prompt mode'),[['clean',T('Gambar bersih tanpa tulisan','Artwork only')],['full',T('Poster lengkap dengan tulisan','Full poster with text')]])
+ panel.append(node('small',T('Salin ke ChatGPT atau Gemini. Untuk ejaan presisi, pilih gambar bersih, lalu unggah hasilnya melalui ＋ Gambar.','Copy to ChatGPT or Gemini. For exact lettering, generate clean art and import it using ＋ Artwork.')))
+ let u=node('textarea');u.id='prompt16';u.readOnly=true;u.rows=9;panel.append(u,btn(T('Salin prompt','Copy prompt'),()=>copy(u.value),'primary'))
+ let caption=node('textarea');caption.id='promo16';caption.rows=6;caption.oninput=()=>{p.caption=caption.value;dirty=true;cancelJob()}
+ panel.append(node('h3',T('Caption promosi','Social caption')),caption)
+ row(panel).append(btn(T('Salin caption','Copy caption'),()=>copy(caption.value),'on'),btn(T('Susun dari data terbaru','Refresh from credits'),()=>{p.caption='';touch()}),btn(T('Unduh TXT','Download TXT'),()=>cinema.txt(p.title||'DEVAKA',posterPrompt()+'\n\n'+promo()+'\n\n'+credits())))
+ }else{
+ panel.append(node('p',T('Draf disimpan di browser ini. Unggah kembali gambar dan font pribadi setelah membuka draf.','Drafts are local to this browser. Reattach personal art and fonts after opening a draft.')))
+ if(!drafts.length)panel.append(node('small',T('Belum ada draf.','No drafts yet.')))
+ drafts.forEach((v,i)=>row(panel).append(btn(v.title+' · '+v.ratio,()=>replace({...v}),'on'),btn(T('Hapus','Delete'),()=>{
+ if(!confirm(T('Hapus draf ini?','Delete draft?')))return
+ let next=drafts.filter((_,j)=>j!==i)
+ if(save('posters16',next)){drafts=next;mount()}
+ })))
+ }
+ if(!loaded){
+ loaded=true
+ let holder=node('div','','poster');holder.hidden=true;document.body.append(holder)
+ let url=getComputedStyle(holder).backgroundImage.slice(4,-1).replace(/^["']|["']$/g,'');holder.remove()
+ let im=new Image();im.onload=()=>{sheet=im;update()};im.src=url
+ }
+ update()
+}
+return {mount,filmImport}
+})()
 
 el('keyOpen').onclick=settings;el('stop').onclick=cancelJob;el('lang').onclick=()=>{en=!en;save('en',en);render()};el('theme').onclick=()=>{light=!light;save('light',light);document.body.classList.toggle('light',light);el('theme').textContent=light?'☾':'☼'};render()
 </script></html>
